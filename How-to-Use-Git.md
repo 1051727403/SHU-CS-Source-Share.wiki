@@ -63,6 +63,40 @@ git config --global --unset http.proxy
 git config --global --unset https.proxy
 ```
 
-## 3. Remote Repo
+## 3. Local Repo
+### 3.1. Initialize Local Repository
 
-## 4. Local Repo
+将终端路径设置为工作区路径, 输入以下指令可以将当前工作区创建为一个本地储存库 (Local Repository).  
+
+```
+git init
+```
+
+**本地 Repo 可以记录开发过程中不同版本 (version), 分支 (branch) 等信息.**
+
+### 3.2. Commit Your Modifications to Local Repository
+
+当工作区内的文件发生更改, 输入以下指令可以查看更改详细信息:
+
+```
+git status
+```
+
+可以利用以下指令将工作区内的更改 **add** 到 Staged Area (add 后, 更改还没被正式记录下来, 只是被缓存了):
+
+```
+git add <Your modified file's path>
+```
+
+接着利用以下指令可以正式将更改 **commit** 到 Local Repository:
+
+```
+git commit -m "Write Some Message Here to Explain What has Been Changed"
+```
+
+**commit** 完成后, 当前的工作区内的所有内容将成为一个 **版本**, 之后如果开发出现问题, 可以进行 **版本回退**, 这里不多赘述.
+
+- **注意**: 只有将更改 **commit** 到本地 Repo 后, 才能进一步 **push** 到远程 Repo (如 GitHub Repo)
+
+
+## 4. Remote Repo
