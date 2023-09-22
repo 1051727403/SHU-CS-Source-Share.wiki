@@ -1,4 +1,13 @@
 # How to Use Git
+## 0. 基本概念和定义
+|名称|译名|意义|
+|:---:|:---:|:---:|
+|Git|/|分布式版本控制系统, 通俗地说是帮你在开发中管理不同版本的项目的软件|
+|GitHub|/|基于 web 的版本控制和协作平台, 通俗的说是个程序员上传分享代码的网盘|
+|Workspace Area|工作区|你在开发一个项目, 这个项目的所有内容一定统一存放在一个根目录中, 这个根目录就是当前项目的工作区|
+|(Local) Git Repository|本地 Git 储存库|附属于工作区的一个本地 "储存库", 储存了当前项目的不同版本, 分支等信息|
+|(Remote) Repository|远程储存库|相当于本地 Git Repo 的镜像, local repo 改了需要 push 到 remote repo, remote 改了要 pull 到 local|
+
 ## 1. Download & Install
 [Git 官网](https://git-scm.com/downloads) 给出了各系统下载安装 Git 的方式, 请选择最新版本安装.
 - **注意**: 本文只解释如何使用 **Git Bash (终端)** 进行版本控制.
@@ -63,10 +72,10 @@ git config --global --unset http.proxy
 git config --global --unset https.proxy
 ```
 
-## 3. Local Repository
-### 3.1. Initialize Local Repository
+## 3. (Local) Git Repository
+### 3.1. Initialize (Local) Git Repository
 
-将终端路径设置为工作区路径, 输入以下指令可以将当前工作区创建为一个本地储存库 (Local Repository).  
+将终端路径设置为工作区路径, 输入以下指令可以将当前工作区创建为一个本地 Git 储存库 (Local Git Repository).  
 
 ```
 git init
@@ -74,7 +83,7 @@ git init
 
 **本地 Repo 可以记录开发过程中不同版本 (version), 分支 (branch) 等信息.**
 
-### 3.2. Commit Your Modifications to Local Repository
+### 3.2. Commit Your Modifications to (Local) Git Repository
 
 当工作区内的文件发生更改, 输入以下指令可以查看更改详细信息:
 
@@ -91,17 +100,19 @@ git add <Your modified file's path>
 接着利用以下指令可以正式将更改 **commit** 到 Local Repository:
 
 ```
-git commit -m "Write Some Message Here to Explain What has Been Changed"
+git commit -m "Write Some Message Here to Explain What has Been Modified"
 ```
 
 **commit** 完成后, 当前的工作区内的所有内容将成为一个 **版本**, 之后如果开发出现问题, 可以进行 **版本回退**, 这里不多赘述.
 
-- **注意**: 只有将更改 **commit** 到本地 Repo 后, 才能进一步 **push** 到远程 Repo (如 GitHub Repo)
+- **注意**: 只有将更改 **commit** 到本地 repo 后, 才能进一步 **push** 到 remote repo (如 GitHub Repo)
 
 
 ## 4. Remote Repository
-### 4.1. Create a GitHub Repository
-请创建一个**属于你的** GitHub Repo, 该 Repo 将作为 Remote Repo.
+### 4.1. Create a (Remote) GitHub Repository
+请创建一个**属于你的** GitHub Repo, 该 Repo 将作为 Remote Repo.  
+
+**注意**: 目前 GitHub 上创建的 repo 默认分支名为 `main` (而非 `master`). 这是为了回应 Black Lives Matter 运动.
 
 ### 4.2. Clone Your GitHub Repository to Local
 
@@ -126,8 +137,29 @@ git clone <Your GitHub Repo's URL>
 
 > 如果出现网络连接或者端口错误, 可以参考 [Settings-Proxy](https://github.com/1051727403/SHU-CS-Source-Share/wiki/How-to-Use-Git#22-proxy).
 
-Clone 完成后, 本地文件内将出现一个新的文件夹, 该文件夹名与 GitHub repo 的名称相同;  
+Clone 完成后, "D:/MyProjects" 内将出现一个新的文件夹, 该文件夹名与 GitHub repo 的名称相同;  
 文件夹内部存在一个隐藏的 .git 文件夹, 因此该文件夹是一个 Git repo, 并且该 Git repo 连接到了 remote GitHub repo.
 
-将终端路径切换到 clone 下来的文件夹内部, 目前该文件夹是我们的工作区 (Workspace Area), 也就是真正的项目文件夹.
+将终端路径切换到 clone 下来的文件夹内部, 该文件夹是我们的工作区, 也就是真正的项目文件夹.
 
+### 4.3. Push Modifications to Remote Repository
+
+让我们做个练习吧, 请先在工作区创建一个 "SHUSHU.txt" 文件.
+
+在 [3.2. Commit Your Modifications to Local Repository](https://github.com/1051727403/SHU-CS-Source-Share/wiki/How-to-Use-Git#32-commit-your-modifications-to-local-repository) 中, 我们已经讲述了如何将本地的更改 **commit** 至 (local) Git repo.  
+请参考该节内容, 将 "我创建了 SHUSHU.txt" 这个 modification **commit** 到 (local) Git repo 中.
+
+如果你成功了, 当再次输入 `git status` 时, 应该会出现类似下面的提示:
+
+```
+On branch main
+Your branch is up to date with 'origin/main'
+```
+
+接着只要输入以下指令, 就能将 "我创建了 SHUSHU.txt" 这个 modification **push** 到 (remote) GitHub repo 上了 (请将 `<branch name>` 替换为 GitHub repo 中对应的分支名, 默认应该是 `main`):
+
+```
+git push origin <branch name>
+```
+
+刷新 GitHub 上的 Repo 页面, 能够发现 "SHUSHU.txt" 已经被同步至 (remote) GitHub repo.
