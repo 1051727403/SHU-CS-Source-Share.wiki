@@ -124,7 +124,7 @@ cd D:/MyProjects
 git clone <Your GitHub Repo's URL>
 ```
 
-> 如果出现网络连接或者端口错误, 可以参考 [Settings-Proxy]().
+> 如果出现网络连接或者端口错误, 可以参考 [Settings-Proxy](https://github.com/1051727403/SHU-CS-Source-Share/wiki/How-to-Use-Git#22-proxy).
 
 Clone 完成后, 本地文件内将出现一个新的文件夹, 该文件夹名与 GitHub repo 的名称相同;  
 文件夹内部存在一个隐藏的 .git 文件夹, 因此该文件夹是一个 Git repo, 并且该 Git repo 连接到了 remote GitHub repo.
