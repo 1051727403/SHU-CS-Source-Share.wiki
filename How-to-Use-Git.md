@@ -109,12 +109,12 @@ git commit -m "Write Some Message Here to Explain What has Been Modified"
 
 
 ## 4. Remote Repository
-### 4.1. Create a (Remote) GitHub Repository
+### 4.1. Create a Remote GitHub Repository
 请创建一个**属于你的** GitHub Repo, 该 Repo 将作为 Remote Repo.  
 
 **注意**: 目前 GitHub 上创建的 repo 默认分支名为 `main` (而非 `master`). 这是为了回应 Black Lives Matter 运动.
 
-### 4.2. Clone Your GitHub Repository to Local
+### 4.2. Clone GitHub Repository to Local
 
 如 Fig.1 所示, 在 repo 主页点击 `<> Code` 图标 (绿色), 在弹出窗口复制 https url.
 
@@ -142,12 +142,23 @@ Clone 完成后, "D:/MyProjects" 内将出现一个新的文件夹, 该文件夹
 
 将终端路径切换到 clone 下来的文件夹内部, 该文件夹是我们的工作区, 也就是真正的项目文件夹.
 
-### 4.3. Push Modifications to Remote Repository
+**注意**: Clone 下来的 GitHub repo 实际上已经是一个 Workspace + Git repo 的结构, 其中 Git repo 连接到了 remote GitHub repo.
 
-让我们做个练习吧, 请先在工作区创建一个 "SHUSHU.txt" 文件.
+### 4.3. Link Your Local Git Repository to Remote GitHub Repository
 
-在 [3.2. Commit Your Modifications to Local Repository](https://github.com/1051727403/SHU-CS-Source-Share/wiki/How-to-Use-Git#32-commit-your-modifications-to-local-repository) 中, 我们已经讲述了如何将本地的更改 **commit** 至 (local) Git repo.  
-请参考该节内容, 将 "我创建了 SHUSHU.txt" 这个 modification **commit** 到 (local) Git repo 中.
+
+### 4.4. Push Modifications to Remote Repository
+
+让我们做个练习吧,  
+
+Clone 一个 GitHub repo 到本地 ([连接: 如何做]()), 或者将一个 local repo 连接到 GihtHub repo ([链接: 如何做]()).
+
+总之你应该有一个 workspace + Git repo, 同时 Git repo 连接到了 GitHub repo 的结构.
+
+请先在 workspace 创建一个 "SHUSHU.txt" 文件, 然后将终端路径切换到 workspace 内.
+
+在 [3.2. Commit Your Modifications to Local Repository](https://github.com/1051727403/SHU-CS-Source-Share/wiki/How-to-Use-Git#32-commit-your-modifications-to-local-repository) 中, 我们已经讲述了如何将本地的 modifications **commit** 至 local Git repo.  
+请参考该节内容, 将 "我创建了 SHUSHU.txt" 这个 modification **commit** 到 local Git repo 中.
 
 如果你成功了, 当再次输入 `git status` 时, 应该会出现类似下面的提示:
 
@@ -156,10 +167,55 @@ On branch main
 Your branch is up to date with 'origin/main'
 ```
 
-接着只要输入以下指令, 就能将 "我创建了 SHUSHU.txt" 这个 modification **push** 到 (remote) GitHub repo 上了 (请将 `<branch name>` 替换为 GitHub repo 中对应的分支名, 默认应该是 `main`):
+接着只要输入以下指令, 就能将 "我创建了 SHUSHU.txt" 这个 modification **push** 到 remote GitHub repo 上了 (请将 `<branch name>` 替换为 GitHub repo 中对应的分支名, 默认应该是 `main`):
 
 ```
 git push origin <branch name>
 ```
 
 刷新 GitHub 上的 Repo 页面, 能够发现 "SHUSHU.txt" 已经被同步至 (remote) GitHub repo.
+
+
+### 4.5. Pull Modifications to Local Repository
+
+当本地工作区 (local repo) 的项目版本落后于 Remote Repo (或者说 Remote Repo 中有新更新),  
+就需要将 Remote Repo 中的 modifications **pull** 至 local.
+
+具体来说, 打开终端, 切换路径到工作区内;
+
+你需要确保自己的 workspace 有 workspace + Git repo, 同时 Git repo 连接到了 GitHub repo 的结构;  
+你可以通过 [Clone GitHub Repository to Local]() 或者 [Link Your Local Git Repository to Remote GitHub Repository]() 完成这个结构.
+
+然后输入命令:
+```
+git pull
+```
+即可将 GitHub repo 中的 modifications **pull** 至 local.
+
+### 4.4. Fork Other's Repository
+
+如果你不是项目的直接合作者, 必须要 **fork** 他人的项目成为你自己的项目后才能通过 **pull request** 的方式进行贡献.
+
+本节先讲如何 **fork** 他人的项目 (GitHub Repo).
+
+打开 [SHU-Course-Sorce-Share](https://github.com/1051727403/SHU-CS-Source-Share) 主页, 如 Fig.2 所示:
+
+<p align="center">
+<img src=https://github.com/1051727403/SHU-CS-Source-Share/assets/88996356/6d116aab-59ca-4cd2-92f6-50a0670ae278 width=800><br>
+Figure 2. 点击右上角 Fork
+</p>
+
+点击 Fork, 将本项目的 GitHub repo fork 至你的个人储存库中.
+
+Fork 完成后, 你个人的储存库中会出现一个新的与 [SHU-Course-Sorce-Share](https://github.com/1051727403/SHU-CS-Source-Share) 同名的 Github Repo, 如 Fig.3 所示:
+
+<p align="center">
+<img src=https://github.com/1051727403/SHU-CS-Source-Share/assets/88996356/91bbf995-948d-4127-924c-e28a580e0ea0 width=800><br>
+Figure 3. Fork 完之后会跳转到你的 GitHub repo.
+</p>
+
+我们需要关注三个部分:
+
+1. 表示这个 repo 的所有者是你, 是你从 [SHU-Course-Sorce-Share](https://github.com/1051727403/SHU-CS-Source-Share) fork 过来的拷贝
+2. 当你对你的 fork 来的拷贝 repo 进行了一些更改 ([链接: 如何对自己的 Remote Repo 提交 modification](https://github.com/1051727403/SHU-CS-Source-Share/wiki/How-to-Use-Git#43-push-modifications-to-remote-repository)), 可以通过 contribute 按钮打开一个 pull request; 这个 pull request 是对 [SHU-Course-Sorce-Share](https://github.com/1051727403/SHU-CS-Source-Share) 的 request, 简而言之是希望 [SHU-Course-Sorce-Share](https://github.com/1051727403/SHU-CS-Source-Share) 同意将你的 modification 从你的这份拷贝 repo 中同步到 [SHU-Course-Sorce-Share](https://github.com/1051727403/SHU-CS-Source-Share).
+3. 与 2 相反, 如果 [SHU-Course-Sorce-Share](https://github.com/1051727403/SHU-CS-Source-Share) 做了一些更新, 你需要通过 sync 按钮将这些 modifications 同步至你的 fork 来的拷贝 repo 中; 之后再 pull 至你的 local repo.
