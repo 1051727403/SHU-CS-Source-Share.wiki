@@ -26,14 +26,14 @@
 
 ## 1. Download & Install
 
-**注意**: Linux 用户可以直接通过 `sudo apt install git` 安装 git.
+Linux 用户可以直接通过 `sudo apt install git` 安装 git.
 
-[Git 官网](https://git-scm.com/downloads) 给出了各系统下载安装 Git 的方式, 请选择最新版本安装.
+Windows 用户可以在 [Git 官网](https://git-scm.com/downloads) 下载安装最新版本 Git.
 
 - **注意**: 本文只解释如何使用 **Git Bash (终端)** 进行版本控制.
 
 
-无论是 Windows 还是 Linux, 如果系统带图形界面, 都可以在 workspace 文件夹的空白处右键;  
+无论是 Windows 还是 Linux, 只要系统带图形界面, 都可以在 workspace 文件夹的空白处右键;  
 在弹出菜单中, Linux 用户请选择打开终端 (terminal), 而 **Windows 用户请选择打开 git bash**.
 
 **为了方便书写, 后文统一使用 "终端" 一词, Windows 用户需要明白这是指 git bash 而不是 cmd 或者 powershell.**
