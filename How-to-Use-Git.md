@@ -211,7 +211,7 @@ cd D:/MyProjects
 git clone <Your GitHub Repo's URL>
 ```
 
-> 如果出现网络连接或者端口错误, 可以参考 [2.2. (Deprecated) Proxy for HTTP and HTTPS](https://github.com/1051727403/SHU-CS-Source-Share/wiki/How-to-Use-Git#22-deprecated-proxy-for-http-and-https).
+> 如果出现网络连接或者端口错误, 可以参考 [2.2. (Deprecated) Proxy for HTTP and HTTPS](https://github.com/1051727403/SHU-CS-Source-Share/wiki/How-to-Use-Git#22-deprecated-proxy-for-http-and-https) 设置代理.
 
 Clone 完成后, "D:/MyProjects" 内将出现一个新的文件夹, 该文件夹名与 GitHub 上你创建的 GitHub repo 的名称相同;   
 
@@ -247,7 +247,7 @@ ssh-keygen -t ed25519 -C "write some comments here" -f ~/.ssh/your_key_name
 
 输入命令后终端提示设置密码, 建议设置一个密码;
 
-**注意**: 在你输入密码时, 终端的界面上不会显示出白色的输入内容字符 (看起来和没输入一样), 这是对周围环境的防范.
+- **注意**: 在你输入密码时, 终端的界面上不会显示出白色的输入内容字符 (看起来和没输入一样), 这是对周围环境的防范.
 
 再次输入与刚刚相同的密码, 匹配成功后显示密钥成功生成, 并输出了密钥的指纹和随机图像. 可以忽略这些内容.
 
@@ -292,6 +292,35 @@ ssh -T git@github.com
 如果提示: `git@github.com: Permission denied (publickey)`,  
 可能是网络连接失败, 可以再试几次,  
 或者参考 [2.3. Proxy for SSH](https://github.com/1051727403/SHU-CS-Source-Share/wiki/How-to-Use-Git#23-proxy-for-ssh) 设置代理.
+
+以上步骤完成后, 在你的 GitHub 中创建一个新的个人 repo,  
+参考 Fig.2 复制仓库地址: 
+
+<p align="center">
+<img src=imgs/002.png width=400><br>
+Figure 2. 点击绿色 Button 后点击红圈内的正方形 Button 复制仓库地址.
+</p>
+
+打开终端, 将路径切换到本地的某个文件夹下, 例如: 
+
+```
+cd D:/MyProjects
+```
+
+输入以下指令将你刚刚创建的 GitHub Repo **clone** 至本地 (请将 `<Your Repo's Address>` 替换为上一步你复制的仓库地址):
+
+```
+git clone <Your GitHub Repo's Address>
+```
+
+> 如果出现网络连接或者端口错误, 可以参考 [2.3. Proxy for SSH](https://github.com/1051727403/SHU-CS-Source-Share/wiki/How-to-Use-Git#23-proxy-for-ssh) 设置代理.
+
+Clone 完成后, "D:/MyProjects" 内将出现一个新的文件夹, 该文件夹名与 GitHub 上你创建的 GitHub repo 的名称相同;   
+
+文件夹内部存在一个隐藏的 .git 文件夹, 因此该文件夹是一个 Git repo, 并且该 Git repo 连接到了 remote GitHub repo.
+
+将终端路径切换到 clone 下来的文件夹内部, 该文件夹是我们的正式 workspace, 也就是真正的项目文件夹.
+
 
 ### 4.4. Link Your Local Git Repository to Remote GitHub Repository
 
