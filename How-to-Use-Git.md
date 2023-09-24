@@ -53,8 +53,8 @@ git -v
 当利用 Git 进行版本管理并希望 commit 一些 modifications 时, 需要提供 user 的信息;  
 具体来说, 你需要设置 (local to workspace 或 global 的) :
 
-- user.name
-- user.email
+- `user.name`
+- `user.email`
 
 **你的所有 commit 记录中都会包含你设定的 user 信息.**  
 
@@ -132,7 +132,7 @@ git config --global --unset https.proxy
 在 ~/.ssh/ 路径下打开名为 "config" 的文件,  
 在 [4.3. Clone GitHub Repository to Local - SSH](https://github.com/1051727403/SHU-CS-Source-Share/wiki/How-to-Use-Git#43-clone-github-repository-to-local---ssh) 中, 我们已经写了一些内容去配置 ssh key.  
 
-请做出如下更改以设置 ssh proxy (`<IP>` 和 `<PORT>` 请替换为对应代理 ip 和端口:
+请做出如下更改以设置 ssh proxy (`<IP>` 和 `<PORT>` 请替换为对应代理 ip 和端口):
 
 ```
 Host github.com
@@ -195,8 +195,8 @@ git commit -m "Write Some Message Here to Explain What has Been Modified"
 如 Fig.1 所示, 在 repo 主页点击 `<> Code` 图标 (绿色), 在弹出窗口复制 https url.
 
 <p align="center">
-<img src=https://github.com/1051727403/SHU-CS-Source-Share/assets/88996356/644730e0-74e3-4035-bcc1-f1fa01e093b3 width=400><br>
-Figure 1. 点击绿色 Button 后点击红圈圈出的 Button 复制 URL.
+<img src=imgs/001.png width=400><br>
+Figure 1. 点击绿色 Button 后点击红圈内的正方形 Button 复制 HTTPS URL.
 </p>
 
 打开终端, 将路径切换到本地的某个文件夹下, 例如: 
