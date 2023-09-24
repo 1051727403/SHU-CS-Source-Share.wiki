@@ -1,5 +1,5 @@
 # How to Use Git
-## 0. 基本概念和定义
+## 0. Basics
 
 下表中的词在本文都会以英文形式出现:
 
@@ -126,10 +126,24 @@ git config --global --unset https.proxy
 
 ### 2.3. Proxy for SSH
 
-代理设置方式在 [4.3. Clone GitHub Repository to Local - SSH](https://github.com/1051727403/SHU-CS-Source-Share/wiki/How-to-Use-Git#43-clone-github-repository-to-local---ssh) 中给出.
+请先根据 [4.3. Clone GitHub Repository to Local - SSH](https://github.com/1051727403/SHU-CS-Source-Share/wiki/How-to-Use-Git#43-clone-github-repository-to-local---ssh) 生成一份能连接至 GitHub 账户的 ssh key.
 
-## 3. (Local) Git Repository
-### 3.1. Initialize (Local) Git Repository
+在 ~/.ssh/ 路径下打开名为 "config" 的文件,  
+根据 [4.3. Clone GitHub Repository to Local - SSH](https://github.com/1051727403/SHU-CS-Source-Share/wiki/How-to-Use-Git#43-clone-github-repository-to-local---ssh), 该文件中应该已经有 ssh key 配置.  
+
+在文件中添加以下行以设置 ssh proxy (<IP> 和 <PORT> 请替换为对应代理 ip 和端口:
+
+```
+Host github.com
+  Hostname github.com
+  User git
+  ProxyCommand connect -S <IP>:<PORT> %h %p   # Add here to set ssh proxy
+  PreferredAuthentications publickey
+  IdentityFile ~/.ssh/your_key_name
+```
+
+## 3. Local Git Repository
+### 3.1. Initialize Local Git Repository
 
 你可以为任意一个 workspace 创建一个 local Git repo, 进而进行版本控制.
 
@@ -166,7 +180,7 @@ git commit -m "Write Some Message Here to Explain What has Been Modified"
 
 - **注意**: 只有将 modifications **commit** 到 local Git repo 后, 才能进一步 **push** 到 remote repo (如 GitHub Repo)
 
-## 4. Remote Repository
+## 4. Remote GitHub Repository
 ### 4.1. Create a Remote GitHub Repository
 
 请在 GitHub 上创建一个**属于你的** GitHub Repo, 该 Repo 将作为 Remote Repo.  
