@@ -12,10 +12,10 @@
 |Modification|改动|添加/删除/移动 wrokspace 中的文件, 或改动其中的内容|
 |Remote (GitHub) Repository|远程储存库|相当于 local Git Repo 的镜像 (类似于一个网盘); 如果 local repo 有改动, 则需要 push modifications 到 remote repo, 反之 remote 有改动要 pull 到 local|
 |Staged Area|缓存区|用来**缓存**你将要提交至 local Git repo 的 modifications (提交成功后, 会作为一个 version 保存在 local Git repo 中)|
-|Add|不译|将 modifications 从 workspace push 至 staged area|
-|Commit|不译|确认 staged area 中的内容, 即: "新的 version 中有哪些 modifications"; 确认后提交给 local Git repo 后成为一个新 version|
-|Push|不译|将新 version push 至 remote repo, 或者说是 "将 modifications 同步到 remote"|
-|Pull|不译|将 remote repo 中的新 version (modifications) 同步到 local|
+|Add|/|将 modifications 从 workspace push 至 staged area|
+|Commit|/|确认 staged area 中的内容, 即: "新的 version 中有哪些 modifications"; 确认后提交给 local Git repo 后成为一个新 version|
+|Push|/|将新 version push 至 remote repo, 或者说是 "将 modifications 同步到 remote"|
+|Pull|/|将 remote repo 中的新 version (modifications) 同步到 local|
 
 请注意:
 - 整个项目放在一个文件夹内, 项目的根目录 (root directory) 应该是你的 workspace.
@@ -129,9 +129,9 @@ git config --global --unset https.proxy
 请先根据 [4.3. Clone GitHub Repository to Local - SSH](https://github.com/1051727403/SHU-CS-Source-Share/wiki/How-to-Use-Git#43-clone-github-repository-to-local---ssh) 生成一份能连接至 GitHub 账户的 ssh key.
 
 在 ~/.ssh/ 路径下打开名为 "config" 的文件,  
-根据 [4.3. Clone GitHub Repository to Local - SSH](https://github.com/1051727403/SHU-CS-Source-Share/wiki/How-to-Use-Git#43-clone-github-repository-to-local---ssh), 该文件中应该已经有 ssh key 配置.  
+在 [4.3. Clone GitHub Repository to Local - SSH](https://github.com/1051727403/SHU-CS-Source-Share/wiki/How-to-Use-Git#43-clone-github-repository-to-local---ssh) 中, 我们已经写了一些内容去配置 ssh key.  
 
-在文件中添加以下行以设置 ssh proxy (<IP> 和 <PORT> 请替换为对应代理 ip 和端口:
+请做出如下更改以设置 ssh proxy (`<IP>` 和 `<PORT>` 请替换为对应代理 ip 和端口:
 
 ```
 Host github.com
