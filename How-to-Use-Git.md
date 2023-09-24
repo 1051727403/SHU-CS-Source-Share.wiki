@@ -18,7 +18,7 @@
 |Pull|/|将 remote repo 中的新 version (modifications) 同步到 local|
 
 请注意:
-- 整个项目放在一个文件夹内, 项目的根目录 (root directory) 应该是你的 workspace.
+- 整个项目放在一个文件夹内, 项目的根目录 (root directory) 就是你的 workspace.
 - Workspace 内部有项目的所有文件, 以及一个隐藏的名为 ".git" 的文件夹, 该文件夹即项目的 Git repo.
 - Git repo 是本地的 (local), 即你可以在本地完成 version control (记录所有 modifications, 便于版本回退, 开发记录, 多设备部署同步等).
 - Git repo 可以连接到 remote repo, 上传/下载新的 version (modifications), 类似于网盘的同步.
@@ -32,13 +32,14 @@ Windows 用户可以在 [Git 官网](https://git-scm.com/downloads) 下载安装
 
 - **注意**: 本文只解释如何使用 **Git Bash (终端)** 进行版本控制.
 
-
 无论是 Windows 还是 Linux, 只要系统带图形界面, 都可以在 workspace 文件夹的空白处右键;  
 在弹出菜单中, Linux 用户请选择打开终端 (terminal), 而 **Windows 用户请选择打开 git bash**.
 
-**为了方便书写, 后文统一使用 "终端" 一词, Windows 用户需要明白这是指 git bash 而不是 cmd 或者 powershell.**
+此时终端的打开路径将是 workspace 文件夹的路径.
 
-打开后应该可以发现终端的路径已经切换至 workspace 路径, 无需额外调用 'cd' 命令.
+> 如果不带图形界面, 请打开终端 cd 到 workspace 文件夹的路径去.
+
+**为了方便书写, 后文统一使用 "终端" 一词, Windows 用户需要明白这是指 git bash 而不是 cmd 或者 powershell.**
 
 输入以下命令检查 git 版本:
 
@@ -183,9 +184,9 @@ git commit -m "Write Some Message Here to Explain What has Been Modified"
 ## 4. Remote GitHub Repository
 ### 4.1. Create a Remote GitHub Repository
 
-请在 GitHub 上创建一个**属于你的** GitHub Repo, 该 Repo 将作为 Remote Repo.  
+请在 GitHub 上创建一个**属于你的** GitHub Repo, 该 Repo 是一个 Remote GitHub Repo.  
 
-**注意**: 目前 GitHub 上创建的 repo 默认分支名为 `main` (而非 `master`). 这是为了回应 Black Lives Matter 运动.
+- **注意**: GitHub 上创建的 repo 默认分支名为 `main` (而非 `master`). 这是为了回应 Black Lives Matter 运动.
 
 ### 4.2. (Deprecated) Clone GitHub Repository to Local - HTTPS
 
@@ -204,13 +205,13 @@ Figure 1. 点击绿色 Button 后点击红圈圈出的 Button 复制 URL.
 cd D:/MyProjects
 ```
 
-输入以下指令将 GitHub Repo **clone** 至本地 (请将 `<Your Repo's URL>` 替换为上一步你复制的内容):
+输入以下指令将你刚刚创建的 GitHub Repo **clone** 至本地 (请将 `<Your Repo's URL>` 替换为上一步你复制的内容):
 
 ```
 git clone <Your GitHub Repo's URL>
 ```
 
-> 如果出现网络连接或者端口错误, 可以参考 [2.2. Proxy for HTTP and HTTPS](https://github.com/1051727403/SHU-CS-Source-Share/wiki/How-to-Use-Git#22-proxy-for-http-and-https).
+> 如果出现网络连接或者端口错误, 可以参考 [2.2. (Deprecated) Proxy for HTTP and HTTPS](https://github.com/1051727403/SHU-CS-Source-Share/wiki/How-to-Use-Git#22-deprecated-proxy-for-http-and-https).
 
 Clone 完成后, "D:/MyProjects" 内将出现一个新的文件夹, 该文件夹名与 GitHub 上你创建的 GitHub repo 的名称相同;   
 
@@ -224,9 +225,9 @@ Clone 完成后, "D:/MyProjects" 内将出现一个新的文件夹, 该文件夹
 
 目前有两种主流的算法生成密钥, 一种是 rsa, 另一种是 ed25519.
 
-ed25519 是一种 ECC 算法, 比起传统的 rsa 更加现代化和高效.
+> ed25519 是一种 ECC 算法, 比起传统的 rsa 更加现代化和高效.
 
-因此本文使用 ed25519 算法生成密钥.
+本文使用 ed25519 算法生成密钥.
 
 **Step 1**
 
@@ -237,7 +238,6 @@ ssh-keygen -t ed25519 -C "write some comments here" -f ~/.ssh/your_key_name
 ```
 
 命令解释:
-
 - `ssh-keygen` 表示生成 ssh 密钥
 - `-t ed25519` 表示使用 ed25519 算法; 如果使用 rsa 算法, 建议输入 `-t rsa -b 4096`, 即生成 4096 bits 的密钥
 - `-C "write some comments here"` 是对该密钥的说明, 引号内可以填写任何文字;
@@ -246,7 +246,8 @@ ssh-keygen -t ed25519 -C "write some comments here" -f ~/.ssh/your_key_name
 **Step 2**
 
 输入命令后终端提示设置密码, 建议设置一个密码;
-**注意**: 在你输入密码时, 终端的界面上不会显示出白色输入内容 (看起来和没输入一样), 这是对周围环境的防范.
+
+**注意**: 在你输入密码时, 终端的界面上不会显示出白色的输入内容字符 (看起来和没输入一样), 这是对周围环境的防范.
 
 再次输入与刚刚相同的密码, 匹配成功后显示密钥成功生成, 并输出了密钥的指纹和随机图像. 可以忽略这些内容.
 
@@ -254,7 +255,7 @@ ssh-keygen -t ed25519 -C "write some comments here" -f ~/.ssh/your_key_name
 
 进入 ~/.ssh/ 这个路径 (里面应该有你前面创建的密钥文件),  
 新建一个文件, 取名为 "config" (不要保留任何后缀名),  
-在文件内输入以下内容 (按需修改 `your_key_name`):
+在文件内输入以下内容 (按需修改 `your_key_name`) 以设置你的 ssh 密钥:
 
 ```
 Host github.com
@@ -276,7 +277,7 @@ Host github.com
 随便取个 Title,  
 在 Key 的输入框中粘贴刚刚复制的公钥.
 
-任意位置打开终端, 输入以下命令:
+回到电脑, 任意位置打开终端, 输入以下命令:
 
 ```
 ssh -T git@github.com
@@ -289,7 +290,8 @@ ssh -T git@github.com
 接着会有类似于: `Hi jamesnulliu! You've successfully authenticated, but GitHub does not provide shell access.` 的提示.
 
 如果提示: `git@github.com: Permission denied (publickey)`,  
-可能是网络连接失败, 可以多试试, 或者参考 [2.3. Proxy for SSH](https://github.com/1051727403/SHU-CS-Source-Share/wiki/How-to-Use-Git#23-proxy-for-ssh) 设置代理.
+可能是网络连接失败, 可以再试几次,  
+或者参考 [2.3. Proxy for SSH](https://github.com/1051727403/SHU-CS-Source-Share/wiki/How-to-Use-Git#23-proxy-for-ssh) 设置代理.
 
 ### 4.4. Link Your Local Git Repository to Remote GitHub Repository
 
