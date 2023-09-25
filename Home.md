@@ -42,23 +42,22 @@
 
 ### SHU-计算机组成原理
 
-1、[[❤️](https://github.com/makeplane/plane#%EF%B8%8F-community)](https://github.com/makeplane/plane#️-community)[[机组原理（1、2）实验报告](https://github.com/1051727403/SHU-CS-Source-Share/tree/main/%E5%AD%A6%E4%B9%A0%E8%B5%84%E6%96%99%EF%BC%88%E9%9D%9E%E7%94%B5%E5%AD%90%E4%B9%A6%EF%BC%89/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BB%84%E6%88%90%E5%8E%9F%E7%90%86)](https://github.com/1051727403/SHU-CS-Source-Share/tree/main/%E5%AD%A6%E4%B9%A0%E8%B5%84%E6%96%99%EF%BC%88%E9%9D%9E%E7%94%B5%E5%AD%90%E4%B9%A6%EF%BC%89/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BB%84%E6%88%90%E5%8E%9F%E7%90%86)：本项目学习资料内
+1、[❤️](https://github.com/makeplane/plane#%EF%B8%8F-community)[机组原理（1、2）实验报告](https://github.com/1051727403/SHU-CS-Source-Share/tree/main/%E5%AD%A6%E4%B9%A0%E8%B5%84%E6%96%99%EF%BC%88%E9%9D%9E%E7%94%B5%E5%AD%90%E4%B9%A6%EF%BC%89/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BB%84%E6%88%90%E5%8E%9F%E7%90%86)：本项目学习资料内
 
-2、[[机组原理（1、2）实验指导书等辅助](https://github.com/1051727403/SHU-CS-Source-Share/tree/main/%E5%AD%A6%E4%B9%A0%E8%B5%84%E6%96%99%EF%BC%88%E9%9D%9E%E7%94%B5%E5%AD%90%E4%B9%A6%EF%BC%89/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BB%84%E6%88%90%E5%8E%9F%E7%90%86)](https://github.com/1051727403/SHU-CS-Source-Share/tree/main/%E5%AD%A6%E4%B9%A0%E8%B5%84%E6%96%99%EF%BC%88%E9%9D%9E%E7%94%B5%E5%AD%90%E4%B9%A6%EF%BC%89/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BB%84%E6%88%90%E5%8E%9F%E7%90%86)：本项目学习资料内
+2、[机组原理（1、2）实验指导书等辅助](https://github.com/1051727403/SHU-CS-Source-Share/tree/main/%E5%AD%A6%E4%B9%A0%E8%B5%84%E6%96%99%EF%BC%88%E9%9D%9E%E7%94%B5%E5%AD%90%E4%B9%A6%EF%BC%89/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BB%84%E6%88%90%E5%8E%9F%E7%90%86)：本项目学习资料内
 
    
 
 ### SHU-编译原理
 
-1、[[❤️](https://github.com/makeplane/plane#%EF%B8%8F-community)](https://github.com/makeplane/plane#️-community)[[编译原理考点和概念全集](https://icy-roadway-527.notion.site/96c5082078494e85994fd6c2e05c1893)](https://icy-roadway-527.notion.site/96c5082078494e85994fd6c2e05c1893)
+1、[❤️](https://github.com/makeplane/plane#%EF%B8%8F-community)[编译原理考点和概念全集](https://icy-roadway-527.notion.site/96c5082078494e85994fd6c2e05c1893)
 
- 2、❤️[[编译原理实验全集](https://github.com/Blbrw/SHU--CompilationPrinciples)](https://github.com/Blbrw/SHU--CompilationPrinciples)
-
+ 2、❤️[编译原理实验全集](https://github.com/Blbrw/SHU--CompilationPrinciples)
    
 
 ### SHU-计算机体系结构
 
-1、[[上海大学计算机体系结构实验四 HPL安装和测试（虚拟机centos7.6环境下保姆级教程！） ](https://blog.csdn.net/qq_51413628/article/details/130628390?spm=1001.2014.3001.5501)](https://blog.csdn.net/qq_51413628/article/details/130628390?spm=1001.2014.3001.5501) 
+1、[上海大学计算机体系结构实验四 HPL安装和测试（虚拟机centos7.6环境下保姆级教程！） ](https://blog.csdn.net/qq_51413628/article/details/130628390?spm=1001.2014.3001.5501)
 
    
 
@@ -66,55 +65,55 @@
 
 ### SHU-数据库
 
-1、[[数据库（1）实验](https://github.com/1051727403/SHU-CS-Source-Share/tree/main/%E5%AD%A6%E4%B9%A0%E8%B5%84%E6%96%99%EF%BC%88%E9%9D%9E%E7%94%B5%E5%AD%90%E4%B9%A6%EF%BC%89/%E6%95%B0%E6%8D%AE%E5%BA%93/%E6%95%B0%E6%8D%AE%E5%BA%93%EF%BC%881%EF%BC%89%E5%AE%9E%E9%AA%8C)](https://github.com/1051727403/SHU-CS-Source-Share/tree/main/%E5%AD%A6%E4%B9%A0%E8%B5%84%E6%96%99%EF%BC%88%E9%9D%9E%E7%94%B5%E5%AD%90%E4%B9%A6%EF%BC%89/%E6%95%B0%E6%8D%AE%E5%BA%93/%E6%95%B0%E6%8D%AE%E5%BA%93%EF%BC%881%EF%BC%89%E5%AE%9E%E9%AA%8C)：本项目学习资料内
+1、[数据库（1）实验](https://github.com/1051727403/SHU-CS-Source-Share/tree/main/%E5%AD%A6%E4%B9%A0%E8%B5%84%E6%96%99%EF%BC%88%E9%9D%9E%E7%94%B5%E5%AD%90%E4%B9%A6%EF%BC%89/%E6%95%B0%E6%8D%AE%E5%BA%93/%E6%95%B0%E6%8D%AE%E5%BA%93%EF%BC%881%EF%BC%89%E5%AE%9E%E9%AA%8C)：本项目学习资料内
 
-2、[[数据库（1、2）PPT、教案、复习资料](https://github.com/1051727403/SHU-CS-Source-Share/tree/main/%E5%AD%A6%E4%B9%A0%E8%B5%84%E6%96%99%EF%BC%88%E9%9D%9E%E7%94%B5%E5%AD%90%E4%B9%A6%EF%BC%89/%E6%95%B0%E6%8D%AE%E5%BA%93)](https://github.com/1051727403/SHU-CS-Source-Share/tree/main/%E5%AD%A6%E4%B9%A0%E8%B5%84%E6%96%99%EF%BC%88%E9%9D%9E%E7%94%B5%E5%AD%90%E4%B9%A6%EF%BC%89/%E6%95%B0%E6%8D%AE%E5%BA%93)：本项目学习资料内
+2、[数据库（1、2）PPT、教案、复习资料](https://github.com/1051727403/SHU-CS-Source-Share/tree/main/%E5%AD%A6%E4%B9%A0%E8%B5%84%E6%96%99%EF%BC%88%E9%9D%9E%E7%94%B5%E5%AD%90%E4%B9%A6%EF%BC%89/%E6%95%B0%E6%8D%AE%E5%BA%93)：本项目学习资料内
 
    
 
 ### SHU-算法设计与分析课程
 
-1、[[❤️](https://github.com/makeplane/plane#%EF%B8%8F-community)](https://github.com/makeplane/plane#️-community)[[SHU算法设计与分析课程实验（含代码实现与报告）](https://github.com/RuoShui66/algorithm)](https://github.com/RuoShui66/algorithm):罗神出品，品质有保障!
+1、[❤️](https://github.com/makeplane/plane#%EF%B8%8F-community)[SHU算法设计与分析课程实验（含代码实现与报告）:罗神出品，品质有保障!
 
 
 
 ### SHU-数字逻辑
 
-1、[[❤️](https://github.com/makeplane/plane#%EF%B8%8F-community)](https://github.com/makeplane/plane#️-community)[[数字逻辑全报告和PPT、实验指导书等资料](https://github.com/1051727403/SHU-CS-Source-Share/tree/main/%E5%AD%A6%E4%B9%A0%E8%B5%84%E6%96%99%EF%BC%88%E9%9D%9E%E7%94%B5%E5%AD%90%E4%B9%A6%EF%BC%89/%E6%95%B0%E5%AD%97%E9%80%BB%E8%BE%91)](https://github.com/1051727403/SHU-CS-Source-Share/tree/main/%E5%AD%A6%E4%B9%A0%E8%B5%84%E6%96%99%EF%BC%88%E9%9D%9E%E7%94%B5%E5%AD%90%E4%B9%A6%EF%BC%89/%E6%95%B0%E5%AD%97%E9%80%BB%E8%BE%91):本项目学习资料内
+1、[❤️](https://github.com/makeplane/plane#%EF%B8%8F-community)[数字逻辑全报告和PPT、实验指导书等资料](https://github.com/1051727403/SHU-CS-Source-Share/tree/main/%E5%AD%A6%E4%B9%A0%E8%B5%84%E6%96%99%EF%BC%88%E9%9D%9E%E7%94%B5%E5%AD%90%E4%B9%A6%EF%BC%89/%E6%95%B0%E5%AD%97%E9%80%BB%E8%BE%91):本项目学习资料内
 
 
 
 ### SHU-软件工程
 
-1、[[软件工程复习PPT等资料](https://github.com/1051727403/SHU-CS-Source-Share/tree/main/%E5%AD%A6%E4%B9%A0%E8%B5%84%E6%96%99%EF%BC%88%E9%9D%9E%E7%94%B5%E5%AD%90%E4%B9%A6%EF%BC%89/%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B)](https://github.com/1051727403/SHU-CS-Source-Share/tree/main/%E5%AD%A6%E4%B9%A0%E8%B5%84%E6%96%99%EF%BC%88%E9%9D%9E%E7%94%B5%E5%AD%90%E4%B9%A6%EF%BC%89/%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B):本项目学习资料内
+1、[软件工程复习PPT等资料](https://github.com/1051727403/SHU-CS-Source-Share/tree/main/%E5%AD%A6%E4%B9%A0%E8%B5%84%E6%96%99%EF%BC%88%E9%9D%9E%E7%94%B5%E5%AD%90%E4%B9%A6%EF%BC%89/%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B):本项目学习资料内
 
 ### SHU-组合数学
 
-1、[[组合数学复习PPT等资料](https://github.com/1051727403/SHU-CS-Source-Share/tree/main/%E5%AD%A6%E4%B9%A0%E8%B5%84%E6%96%99%EF%BC%88%E9%9D%9E%E7%94%B5%E5%AD%90%E4%B9%A6%EF%BC%89/%E7%BB%84%E5%90%88%E6%95%B0%E5%AD%A6)](https://github.com/1051727403/SHU-CS-Source-Share/tree/main/%E5%AD%A6%E4%B9%A0%E8%B5%84%E6%96%99%EF%BC%88%E9%9D%9E%E7%94%B5%E5%AD%90%E4%B9%A6%EF%BC%89/%E7%BB%84%E5%90%88%E6%95%B0%E5%AD%A6):本项目学习资料内
+1、[组合数学复习PPT等资料](https://github.com/1051727403/SHU-CS-Source-Share/tree/main/%E5%AD%A6%E4%B9%A0%E8%B5%84%E6%96%99%EF%BC%88%E9%9D%9E%E7%94%B5%E5%AD%90%E4%B9%A6%EF%BC%89/%E7%BB%84%E5%90%88%E6%95%B0%E5%AD%A6):本项目学习资料内
 
 
 
 ### SHU-C语言
 
-1、[[C语言习题、答案等](https://github.com/1051727403/SHU-CS-Source-Share/tree/main/%E5%AD%A6%E4%B9%A0%E8%B5%84%E6%96%99%EF%BC%88%E9%9D%9E%E7%94%B5%E5%AD%90%E4%B9%A6%EF%BC%89/C%E8%AF%AD%E8%A8%80/C%E8%AF%AD%E8%A8%80%E5%A4%8D%E4%B9%A0%E9%A2%98%E5%90%88%E8%BE%91%E5%8C%85)](https://github.com/1051727403/SHU-CS-Source-Share/tree/main/%E5%AD%A6%E4%B9%A0%E8%B5%84%E6%96%99%EF%BC%88%E9%9D%9E%E7%94%B5%E5%AD%90%E4%B9%A6%EF%BC%89/C%E8%AF%AD%E8%A8%80/C%E8%AF%AD%E8%A8%80%E5%A4%8D%E4%B9%A0%E9%A2%98%E5%90%88%E8%BE%91%E5%8C%85):本项目学习资料内
+1、[C语言习题、答案等](https://github.com/1051727403/SHU-CS-Source-Share/tree/main/%E5%AD%A6%E4%B9%A0%E8%B5%84%E6%96%99%EF%BC%88%E9%9D%9E%E7%94%B5%E5%AD%90%E4%B9%A6%EF%BC%89/C%E8%AF%AD%E8%A8%80/C%E8%AF%AD%E8%A8%80%E5%A4%8D%E4%B9%A0%E9%A2%98%E5%90%88%E8%BE%91%E5%8C%85):本项目学习资料内
 
 
 
 ### SHU-线性代数
 
-1、[[线性代数PPT、个人笔记、复习资料、历年试卷及答案](https://github.com/1051727403/SHU-CS-Source-Share/tree/main/%E5%AD%A6%E4%B9%A0%E8%B5%84%E6%96%99%EF%BC%88%E9%9D%9E%E7%94%B5%E5%AD%90%E4%B9%A6%EF%BC%89/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0)](https://github.com/1051727403/SHU-CS-Source-Share/tree/main/%E5%AD%A6%E4%B9%A0%E8%B5%84%E6%96%99%EF%BC%88%E9%9D%9E%E7%94%B5%E5%AD%90%E4%B9%A6%EF%BC%89/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0):本项目学习资料内
+1、[线性代数PPT、个人笔记、复习资料、历年试卷及答案](https://github.com/1051727403/SHU-CS-Source-Share/tree/main/%E5%AD%A6%E4%B9%A0%E8%B5%84%E6%96%99%EF%BC%88%E9%9D%9E%E7%94%B5%E5%AD%90%E4%B9%A6%EF%BC%89/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0):本项目学习资料内
 
 
 
 ### SHU-数据分析与智能计算
 
-1、[[数据分析与智能计算复习资料](https://github.com/1051727403/SHU-CS-Source-Share/tree/main/%E5%AD%A6%E4%B9%A0%E8%B5%84%E6%96%99%EF%BC%88%E9%9D%9E%E7%94%B5%E5%AD%90%E4%B9%A6%EF%BC%89/%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E4%B8%8E%E6%99%BA%E8%83%BD%E8%AE%A1%E7%AE%97)](https://github.com/1051727403/SHU-CS-Source-Share/tree/main/%E5%AD%A6%E4%B9%A0%E8%B5%84%E6%96%99%EF%BC%88%E9%9D%9E%E7%94%B5%E5%AD%90%E4%B9%A6%EF%BC%89/%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E4%B8%8E%E6%99%BA%E8%83%BD%E8%AE%A1%E7%AE%97):本项目学习资料内
+1、[数据分析与智能计算复习资料](https://github.com/1051727403/SHU-CS-Source-Share/tree/main/%E5%AD%A6%E4%B9%A0%E8%B5%84%E6%96%99%EF%BC%88%E9%9D%9E%E7%94%B5%E5%AD%90%E4%B9%A6%EF%BC%89/%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E4%B8%8E%E6%99%BA%E8%83%BD%E8%AE%A1%E7%AE%97):本项目学习资料内
 
 
 
 ### SHU-大物实验
 
-1、[[大物实验PPT、题库、部分答案参考](https://github.com/1051727403/SHU-CS-Source-Share/tree/main/%E5%AD%A6%E4%B9%A0%E8%B5%84%E6%96%99%EF%BC%88%E9%9D%9E%E7%94%B5%E5%AD%90%E4%B9%A6%EF%BC%89/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86%E5%AE%9E%E9%AA%8C)](https://github.com/1051727403/SHU-CS-Source-Share/tree/main/%E5%AD%A6%E4%B9%A0%E8%B5%84%E6%96%99%EF%BC%88%E9%9D%9E%E7%94%B5%E5%AD%90%E4%B9%A6%EF%BC%89/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86%E5%AE%9E%E9%AA%8C):本项目学习资料内
+1、[大物实验PPT、题库、部分答案参考](https://github.com/1051727403/SHU-CS-Source-Share/tree/main/%E5%AD%A6%E4%B9%A0%E8%B5%84%E6%96%99%EF%BC%88%E9%9D%9E%E7%94%B5%E5%AD%90%E4%B9%A6%EF%BC%89/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86%E5%AE%9E%E9%AA%8C):本项目学习资料内
 
 
 
@@ -134,7 +133,7 @@
 
 -------------------分割线-------------------
 
-**🔥1、[[历年试卷、作业答案、心得体会笔记等](https://github.com/shuosc/libshu)](https://github.com/shuosc/libshu)**
+**🔥1、[历年试卷、作业答案、心得体会笔记等](https://github.com/shuosc/libshu)**
 
 内容预览如下：
 
@@ -142,7 +141,7 @@
 
   
 
-**🔥2、[[学校课内课程的笔记，电子书，复习资料、包括自己写的一些专业课历年卷的解答等](https://github.com/Amadeus-1048/Course-Review)](https://github.com/Amadeus-1048/Course-Review)**
+**🔥2、[学校课内课程的笔记，电子书，复习资料、包括自己写的一些专业课历年卷的解答等](https://github.com/Amadeus-1048/Course-Review)**
 
 内容预览如下：
 
@@ -150,9 +149,9 @@
 
   
 
-**🔥3、[[上海大学网络空间安全专业指南](https://github.com/shu-cake1salie/SHU-Cyberspace-Security-101)](https://github.com/shu-cake1salie/SHU-Cyberspace-Security-101)**:主要是网安专业的内容，包括信息安全技术等专业课相关内容
+**🔥3、[上海大学网络空间安全专业指南](https://github.com/shu-cake1salie/SHU-Cyberspace-Security-101)**:主要是网安专业的内容，包括信息安全技术等专业课相关内容
 
-[[该项目配套网站](https://shu-cake1salie.github.io/SHU-Cyberspace-Security-101/1_course_computer/08A65001_DB/)](https://shu-cake1salie.github.io/SHU-Cyberspace-Security-101/1_course_computer/08A65001_DB/)：上面项目的成品网站
+[该项目配套网站](https://shu-cake1salie.github.io/SHU-Cyberspace-Security-101/1_course_computer/08A65001_DB/)：上面项目的成品网站
 
 目前进度信息预览如下：
 
