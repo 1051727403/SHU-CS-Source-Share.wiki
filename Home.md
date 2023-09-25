@@ -13,6 +13,19 @@
 🤗PS：感谢同学分享！
 
 -------------------分割线-------------------
+
+<table>
+ <tr>
+  <th width=10%, bgcolor=yellow >课程名称</th>
+    <th width=40%, bgcolor=yellow>学习资料、报告等</th>
+    <th width=50%, bgcolor=yellow>电子书</th>
+  </tr>
+ <tr>
+  <td><font color=#FF7F50>数据结构</font></td>
+  <td><font color=#FF7F50>点此跳转</font></td>
+  <td bgcolor=#FF7F50>点此跳转</td>
+</table>
+
 |课程名称|学习资料、报告等| 电子书|
 | :------: |:-------:| :-----:|
 | 数据结构 | 点此跳转 | 点此跳转 |
