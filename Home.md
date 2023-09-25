@@ -22,7 +22,7 @@
 
 ### SHU-计算机网络
 
-1、[[❤️](https://github.com/makeplane/plane#%EF%B8%8F-community)](https://github.com/makeplane/plane#️-community)[[SHU-计网实验分享](https://github.com/1051727403/SHU-NetWork-report)](https://github.com/1051727403/SHU-NetWork-report)
+1、[❤️](https://github.com/makeplane/plane#%EF%B8%8F-community)[SHU-计网实验分享](https://github.com/1051727403/SHU-NetWork-report)
 
   
 
