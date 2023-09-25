@@ -18,12 +18,13 @@
  <tr>
   <th bgcolor=yellow >课程名称</th>
     <th bgcolor=yellow>学习资料、报告等</th>
-    <th  bgcolor=yellow>电子书</th>
+    <th  bgcolor=yellow >电子书</th>
   </tr>
  <tr>
   <td><font color=#FF7F50>数据结构</font></td>
   <td><font color=#FF7F50>点此跳转</font></td>
   <td bgcolor=#FF7F50>点此跳转</td>
+ </tr>
 </table>
 
 |课程名称|学习资料、报告等| 电子书|
