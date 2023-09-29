@@ -149,7 +149,7 @@ Host github.com
 ## 3. 本地 Git 储存库
 ### 3.1. 在工作区内创建 Git 储存库
 
-你可以为任意一个工作区创建一个 local Git repo, 进而进行版本控制.
+你可以为任意一个工作区创建一个本地 Git 储存库, 进而进行版本控制.
 
 将终端路径设置为工作区路径, 输入以下指令可以将当前工作区创建为一个本地 Git 储存库:
 
@@ -162,7 +162,7 @@ git init
 Figure 1. git init 做了什么
 </p>
 
-在 Fig.1 中, 由于我们刚刚创建了一个 Git 储存库, 还没告诉储存库: "**你应该去跟踪工作区里的 main.cpp 的改动.**"  
+在 Fig.1 中, 由于我们刚刚创建了一个 Git 储存库, 但还没告诉储存库: "**你应该去跟踪工作区里的 main.cpp 的改动.**"  
 因此 Git 储存库会告诉你: "**我没有跟踪 (Untracked) 你的工作区里叫 'main.cpp 的文件.**"
 
 ### 3.2. 将改动 commit 至本地 Git 储存库
@@ -175,10 +175,10 @@ git status
 
 对于 Fig. 1 的情况, 终端会输出类似于 "Untraked files: main.cpp" 的提示.
 
-可以利用以下命令将工作区内的改动 **add** 到缓存区(add 后,改动还没被正式记录下来, 只是被缓存了):
+可以利用以下命令将工作区内的改动 **add** 到缓存区(add 后, 改动还没被正式记录下来, 只是被缓存了):
 
 ```
-git add <Modified File Path>
+git add <File Path>
 ```
 
 <p align="center">
@@ -200,8 +200,8 @@ Figure 3. git commit 做了什么
 
 参考 Fig.3, **commit** 完成后, 当前的**工作区内的所有内容**将成为一个**版本**, 记录在本地 Git 储存库中.
 
-假设修改了 main.cpp 中的内容,  
-同时在工作区内又新建了一个 tool.cpp;  
+接着我们修改 main.cpp 中的内容 (比如写两行代码),  
+同时在工作区内又新建一个 tool.cpp;  
 在终端输入 `git status` 命令,  
 会提示 main.cpp 处于 **Modified** 的状态, 而 tool.cpp 处于 **Untracked** 的状态.
 
@@ -222,7 +222,9 @@ git commit -m "<Message>"
 Figure 4. commit 第二个版本
 </p>
 
-如 Fig.4 所示, 我们创建 commit 了所有更改, 在本地 Git 储存库中创建了第二个版本; 这个版本是当前项目的最新版本.
+如 Fig.4 所示, 我们 commit 了工作区中所有的更改,  
+于是在本地 Git 储存库中创建了第二个版本;  
+这个版本是当前项目的最新版本.
 
 之后的开发过程中如果出现问题, 可以进行**版本回退**, 这里不多赘述.
 
