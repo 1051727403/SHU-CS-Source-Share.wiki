@@ -1,5 +1,5 @@
 # How to Use Git
-## 0. Basics
+## 0. 基础内容
 
 下表中的词在本文都会以英文形式出现:
 
@@ -7,24 +7,25 @@
 |:---:|:---:|:---:|
 |Git|/|分布式版本控制系统, 通俗地说是帮你在开发中管理不同版本的项目的软件|
 |GitHub|/|基于 web 的版本控制 (version control) 和协作平台, 通俗的说是个程序员上传分享代码的网盘|
-|Workspace|工作区|你在开发一个项目, 这个项目的所有内容一定统一存放在一个根目录 (root directory) 中, 这个根目录就是当前项目的 workspace|
+|Workspace|工作区|你在开发一个项目, 这个项目的所有内容一定统一存放在一个根目录 (root directory) 中, 这个根目录就是当前项目的工作区|
 |Local Git Repository|本地 Git 储存库|附属于工作区的一个本地 "repo", 储存了当前项目的不同版本, 分支等信息|
 |Modification|改动|添加/删除/移动 wrokspace 中的文件, 或改动其中的内容|
-|Remote (GitHub) Repository|远程储存库|相当于 local Git Repo 的镜像 (类似于一个网盘); 如果 local repo 有改动, 则需要 push modifications 到 remote repo, 反之 remote 有改动要 pull 到 local|
-|Staged Area|缓存区|用来**缓存**你将要提交至 local Git repo 的 modifications (提交成功后, 会作为一个 version 保存在 local Git repo 中)|
-|Add|/|将 modifications 从 workspace push 至 staged area|
-|Commit|/|确认 staged area 中的内容, 即: "新的 version 中有哪些 modifications"; 确认后提交给 local Git repo 后成为一个新 version|
-|Push|/|将新 version push 至 remote repo, 或者说是 "将 modifications 同步到 remote"|
-|Pull|/|将 remote repo 中的新 version (modifications) 同步到 local|
+|Version|版本|当项目中出现改动|
+|Remote (GitHub) Repository|远程储存库|相当于本地 Git 储存库的镜像 (类似于一个网盘); 如果本地储存库有改动, 则需要 push 到远程储存库, 反之 remote 有改动要 pull 到本地|
+|Staged Area|缓存区|用来**缓存**你将要提交至本地 Git 储存库的改动(提交成功后, 会作为一个版本保存在本地 Git 储存库中)|
+|Add|/|将改动从工作区 add 到缓存区|
+|Commit|/|确认缓存区中的内容, 即: "新的版本中有哪些改动"; 确认后提交给本地 Git 储存库后成为一个新 version|
+|Push|/|将新版本 push 至远程储存库, 或者说是 "将改动同步到远程储存库"|
+|Pull|/|将远程储存库中的新版本(改动) 同步到本地 Git 储存库和工作区|
 
 请注意:
-- 整个项目放在一个文件夹内, 项目的根目录 (root directory) 就是你的 workspace.
-- Workspace 内部有项目的所有文件, 以及一个隐藏的名为 ".git" 的文件夹, 该文件夹即项目的 Git repo.
-- Git repo 是本地的 (local), 即你可以在本地完成 version control (记录所有 modifications, 便于版本回退, 开发记录, 多设备部署同步等).
-- Git repo 可以连接到 remote repo, 上传/下载新的 version (modifications), 类似于网盘的同步.
-- GitHub 属于 remote repo 的一种, 但其实也有其他的 remote repo, 例如国内的 Gitee.
+- 整个项目放在一个文件夹内, 项目的根目录就是你的工作区.
+- 工作区内部包含项目的所有文件, 以及一个隐藏的名为 ".git" 的文件夹, 该文件夹即项目的本地 Git 储存库.
+- 本地 Git 储存库是**本地的储存库**, 即你可以在本地完成版本控制 (记录所有改动, 便于: 版本回退, 开发过程记录, 多设备部署同步等).
+- 本地 Git 储存库可以连接到远程储存库 (例如 GitHub 储存库), 上传/下载新的版本 (改动), 类似于网盘的同步操作.
+- GitHub 属于远程储存库 的一种, 但其实也有其他的远程储存库, 例如国内的 Gitee.
 
-## 1. Download & Install
+## 1. 下载 & 安装 Git
 
 Linux 用户可以直接通过 `sudo apt install git` 安装 git.
 
@@ -32,14 +33,16 @@ Windows 用户可以在 [Git 官网](https://git-scm.com/downloads) 下载安装
 
 - **注意**: 本文只解释如何使用 **Git Bash (终端)** 进行版本控制.
 
-无论是 Windows 还是 Linux, 只要系统带图形界面, 都可以在 workspace 文件夹的空白处右键;  
+无论是 Windows 还是 Linux, 只要系统带图形界面, 都可以在工作区 文件夹的空白处右键;  
 在弹出菜单中, Linux 用户请选择打开终端 (terminal), 而 **Windows 用户请选择打开 git bash**.
 
-此时终端的打开路径将是 workspace 文件夹的路径.
+此时终端的打开路径将是工作区 文件夹的路径.
 
-> 如果不带图形界面, 请打开终端 cd 到 workspace 文件夹的路径去.
+> 如果不带图形界面, 请打开终端 cd 到工作区 文件夹的路径去.
 
-**为了方便书写, 后文统一使用 "终端" 一词, Windows 用户需要明白这是指 git bash 而不是 cmd 或者 powershell.**
+- **为了方便书写, 后文统一使用 "终端" 一词, Windows 用户需要明白这是指 git bash 而不是 cmd 或者 powershell.**  
+- **为了方便书写, 后文统一使用 "终端" 一词, Windows 用户需要明白这是指 git bash 而不是 cmd 或者 powershell.**  
+- **为了方便书写, 后文统一使用 "终端" 一词, Windows 用户需要明白这是指 git bash 而不是 cmd 或者 powershell.**
 
 输入以下命令检查 git 版本:
 
@@ -50,16 +53,16 @@ git -v
 ## 2. Settings
 ### 2.1. User
 
-当利用 Git 进行版本管理并希望 commit 一些 modifications 时, 需要提供 user 的信息;  
-具体来说, 你需要设置 (local to workspace 或 global 的) :
+当利用 Git 进行版本管理并希望 commit 一些改动时, 需要提供 user 的信息;  
+具体来说, 你需要设置 (local to工作区 或 global 的) :
 
 - `user.name`
 - `user.email`
 
 **你的所有 commit 记录中都会包含你设定的 user 信息.**  
 
-如果设置了全局 user 信息, 那么当你在其他的 workspace (默认 workspace 已创建相应 Git repo) 利用 Git 进行版本控制时,  
-会始终使用已设置的全局信息 (除非取消了全局设定 或 设定了特定 workspace 的 user 信息).  
+如果设置了全局 user 信息, 那么当你在其他的工作区 (默认工作区 已创建相应 Git repo) 利用 Git 进行版本控制时,  
+会始终使用已设置的全局信息 (除非取消了全局设定 或 设定了特定工作区 的 user 信息).  
 
 设定全局 user 信息的方法如下.
 
@@ -75,7 +78,7 @@ git config --global user.name "your_name"
 git config --global user.email "your_email@example.com"
 ```
 
-如果只想设置当前工作区的 user 信息, 请将终端的路径切换到 workspace 的路径下, 例如:
+如果只想设置当前工作区的 user 信息, 请将终端的路径切换到工作区 的路径下, 例如:
 
 ```
 cd D:/project/my_test_repo
@@ -95,9 +98,9 @@ git config user.email "your_local_email@example.com"
 
 ### 2.2. (Deprecated) Proxy for HTTP and HTTPS
 
-**你应该使用 SSH 连接 remote repo ([4.3. Clone GitHub Repository to Local - SSH](https://github.com/1051727403/SHU-CS-Source-Share/wiki/How-to-Use-Git#43-clone-github-repository-to-local---ssh)) 而不是 HTTP/HTTPS.**
+**你应该使用 SSH 连接远程储存库 ([4.3. Clone GitHub Repository to Local - SSH](https://github.com/1051727403/SHU-CS-Source-Share/wiki/How-to-Use-Git#43-clone-github-repository-to-local---ssh)) 而不是 HTTP/HTTPS.**
 
-由于 remote repo 的服务器 (例如 GitHub) 可能位于国外, 因此有时需要设置代理才能稳定连接.  
+由于远程储存库 的服务器 (例如 GitHub) 可能位于国外, 因此有时需要设置代理才能稳定连接.  
 
 本节提供 http/https 代理的设置方式.
 
@@ -143,43 +146,86 @@ Host github.com
   IdentityFile ~/.ssh/your_key_name
 ```
 
-## 3. Local Git Repository
-### 3.1. Initialize Local Git Repository
+## 3. 本地 Git 储存库
+### 3.1. 在工作区内创建 Git 储存库
 
-你可以为任意一个 workspace 创建一个 local Git repo, 进而进行版本控制.
+你可以为任意一个工作区创建一个 local Git repo, 进而进行版本控制.
 
-将终端路径设置为 workspace 路径, 输入以下指令可以将当前 workspace 创建为一个 local Git repo.  
+将终端路径设置为工作区路径, 输入以下指令可以将当前工作区创建为一个本地 Git 储存库:
 
 ```
 git init
 ```
 
-**Git repo 可以记录开发过程中 version, branch 等信息.**
+<p align="center">
+<img src=imgs/003.png width=80%><br>
+Figure 1. git init 做了什么
+</p>
 
-### 3.2. Commit Your Modifications to Local Git Repository (to Be a Version)
+在 Fig.1 中, 由于我们刚刚创建了一个 Git 储存库, 还没告诉储存库: "**你应该去跟踪工作区里的 main.cpp 的改动.**"  
+因此 Git 储存库会告诉你: "**我没有跟踪 (Untracked) 你的工作区里叫 'main.cpp 的文件.**"
 
-当 workspace 内出现 modifications, 在终端输入以下命令可以查看详细信息:
+### 3.2. 将改动 commit 至本地 Git 储存库
+
+当工作区内的某些文件出现改动, 在终端输入以下命令可以查看详细信息:
 
 ```
 git status
 ```
 
-可以利用以下命令将 workspace 内的 modifications **add** 到 staged area (add 后, modifications 还没被正式记录下来, 只是被缓存了):
+对于 Fig. 1 的情况, 终端会输出类似于 "Untraked files: main.cpp" 的提示.
+
+可以利用以下命令将工作区内的改动 **add** 到缓存区(add 后,改动还没被正式记录下来, 只是被缓存了):
 
 ```
-git add <Your modified file's path>
+git add <Modified File Path>
 ```
 
-接着利用以下命令可以正式将 modifications **commit** 到 local Git repo:
+<p align="center">
+<img src=imgs/004.png width=80%><br>
+Figure 2. git add 做了什么
+</p>
+
+
+接着利用以下命令可以正式将改动 **commit** 到本地 Git 储存库:
 
 ```
-git commit -m "Write Some Message Here to Explain What has Been Modified"
+git commit -m "<Message>"
 ```
 
-**commit** 完成后, 当前的 workspace 内的所有内容将成为一个 **version**, 记录在 Git repo中;  
-之后的开发过程中如果出现问题, 可以进行 **版本回退**, 这里不多赘述.
+<p align="center">
+<img src=imgs/005.png width=80%><br>
+Figure 3. git commit 做了什么
+</p>
 
-- **注意**: 只有将 modifications **commit** 到 local Git repo 后, 才能进一步 **push** 到 remote repo (如 GitHub Repo)
+参考 Fig.3, **commit** 完成后, 当前的**工作区内的所有内容**将成为一个**版本**, 记录在本地 Git 储存库中.
+
+假设修改了 main.cpp 中的内容,  
+同时在工作区内又新建了一个 tool.cpp;  
+在终端输入 `git status` 命令,  
+会提示 main.cpp 处于 **Modified** 的状态, 而 tool.cpp 处于 **Untracked** 的状态.
+
+此时输入以下命令将**所有的更改** (包括 Modified 和 Untracked) 都 add 进缓存区:
+
+```
+git add .
+```
+
+然后输入以下命令 commit 缓存区的更改:
+
+```
+git commit -m "<Message>"
+```
+
+<p align="center">
+<img src=imgs/006.png width=80%><br>
+Figure 4. commit 第二个版本
+</p>
+
+如 Fig.4 所示, 我们创建 commit 了所有更改, 在本地 Git 储存库中创建了第二个版本; 这个版本是当前项目的最新版本.
+
+之后的开发过程中如果出现问题, 可以进行**版本回退**, 这里不多赘述.
+
 
 ## 4. Remote GitHub Repository
 ### 4.1. Create a Remote GitHub Repository
@@ -190,7 +236,7 @@ git commit -m "Write Some Message Here to Explain What has Been Modified"
 
 ### 4.2. (Deprecated) Clone GitHub Repository to Local - HTTPS
 
-**你应该使用 SSH 连接 remote repo ([4.3. Clone GitHub Repository to Local - SSH](https://github.com/1051727403/SHU-CS-Source-Share/wiki/How-to-Use-Git#43-clone-github-repository-to-local---ssh)) 而不是 HTTP/HTTPS.**
+**你应该使用 SSH 连接远程储存库 ([4.3. Clone GitHub Repository to Local - SSH](https://github.com/1051727403/SHU-CS-Source-Share/wiki/How-to-Use-Git#43-clone-github-repository-to-local---ssh)) 而不是 HTTP/HTTPS.**
 
 如 Fig.1 所示, 在 repo 主页点击 `<> Code` 图标 (绿色), 在弹出窗口复制 https url.
 
@@ -217,9 +263,9 @@ Clone 完成后, "D:/MyProjects" 内将出现一个新的文件夹, 该文件夹
 
 文件夹内部存在一个隐藏的 .git 文件夹, 因此该文件夹是一个 Git repo, 并且该 Git repo 连接到了 remote GitHub repo.
 
-将终端路径切换到 clone 下来的文件夹内部, 该文件夹是我们的正式 workspace, 也就是真正的项目文件夹.
+将终端路径切换到 clone 下来的文件夹内部, 该文件夹是我们的正式工作区, 也就是真正的项目文件夹.
 
-**注意**: Clone 下来的 GitHub repo 实际上已经是一个 Workspace + Git repo 的结构, 其中 Git repo 连接到了 remote GitHub repo, 也就是你在 GitHub 上创建的那个.
+**注意**: Clone 下来的 GitHub repo 实际上已经是一个工作区 + Git repo 的结构, 其中 Git repo 连接到了 remote GitHub repo, 也就是你在 GitHub 上创建的那个.
 
 ### 4.3. Clone GitHub Repository to Local - SSH
 
@@ -320,19 +366,19 @@ Clone 完成后, "D:/MyProjects" 内将出现一个新的文件夹, 该文件夹
 
 文件夹内部存在一个隐藏的 .git 文件夹, 因此该文件夹是一个 Git repo, 并且该 Git repo 连接到了 remote GitHub repo.
 
-将终端路径切换到 clone 下来的文件夹内部, 该文件夹是我们的正式 workspace, 也就是真正的项目文件夹.
+将终端路径切换到 clone 下来的文件夹内部, 该文件夹是我们的正式工作区, 也就是真正的项目文件夹.
 
 
 ### 4.4. Link Your Local Git Repository to Remote GitHub Repository
 
-有时候我们希望把 workspace 中已有的项目链接到一个新的 remote repo 中,  
+有时候我们希望把工作区 中已有的项目链接到一个新的远程储存库 中,  
 推荐的做法是参考 [4.3. Clone GitHub Repository to Local - SSH](https://github.com/1051727403/SHU-CS-Source-Share/wiki/How-to-Use-Git#43-clone-github-repository-to-local---ssh) clone 一个空 repo 下来,  
-接着把 workspace 中的所有东西复制到 clone 下来的 repo 中,  
-参考 [3.2. Commit Your Modifications to Local Git Repository (to Be a Version)](https://github.com/1051727403/SHU-CS-Source-Share/wiki/How-to-Use-Git#32-commit-your-modifications-to-local-git-repository-to-be-a-version) commit 你的 modifications,  
-最后参考 [4.5. Push Modifications to Remote Repository](https://github.com/1051727403/SHU-CS-Source-Share/wiki/How-to-Use-Git#45-push-modifications-to-remote-repository) 将 local git repo 中记录的 modifications 同步到 remote repo.
+接着把工作区 中的所有东西复制到 clone 下来的 repo 中,  
+参考 [3.2. Commit Your改动to Local Git Repository (to Be a Version)](https://github.com/1051727403/SHU-CS-Source-Share/wiki/How-to-Use-Git#32-commit-your-改动-to-local-git-repository-to-be-a-version) commit 你的 改动,  
+最后参考 [4.5. Push改动to远程储存库sitory](https://github.com/1051727403/SHU-CS-Source-Share/wiki/How-to-Use-Git#45-push-改动-to-remote-repository) 将本地 Git 储存库中记录的改动同步到远程储存库.
 
-但是如果你的 workspace 中通过 [3.1. Initialize Local Git Repository](https://github.com/1051727403/SHU-CS-Source-Share/wiki/How-to-Use-Git#31-initialize-local-git-repository) 已经建立了一个 local Git repo,  
-还有一种做法可以直接将这个 local Git repo 链接到 remote Github repo;  
+但是如果你的工作区 中通过 [3.1. Initialize Local Git Repository](https://github.com/1051727403/SHU-CS-Source-Share/wiki/How-to-Use-Git#31-initialize-local-git-repository) 已经建立了一个 local Git repo,  
+还有一种做法可以直接将这个本地 Git 储存库链接到 remote Github repo;  
 本节将探讨这个问题.
 
 在 GitHub 上创建一个个人的空 repo 取名为 "remote_test_4_4",  
@@ -340,21 +386,21 @@ Clone 完成后, "D:/MyProjects" 内将出现一个新的文件夹, 该文件夹
 
 参考 [3.1. Initialize Local Git Repository](https://github.com/1051727403/SHU-CS-Source-Share/wiki/How-to-Use-Git#31-initialize-local-git-repository) 将 "local_test_4_4" 初始化为一个 local Git repo.  
 
-在 "local_test_4_4" 中创建一个文件, 参考 [3.2. Commit Your Modifications to Local Git Repository (to Be a Version)](https://github.com/1051727403/SHU-CS-Source-Share/wiki/How-to-Use-Git#32-commit-your-modifications-to-local-git-repository-to-be-a-version) commit 该 modification 到 local Git repo.
+在 "local_test_4_4" 中创建一个文件, 参考 [3.2. Commit Your改动to Local Git Repository (to Be a Version)](https://github.com/1051727403/SHU-CS-Source-Share/wiki/How-to-Use-Git#32-commit-your-改动-to-local-git-repository-to-be-a-version) commit 该 modification 到 local Git repo.
 
 复制你刚刚创建的 GitHub repo 的 ssh 地址.
 
-将终端路径切换到 "local_test_4_4" 内, 通过以下命令将 origin 指向 remote repo (将 `<your remote repo address>` 改为复制的地址):
+将终端路径切换到 "local_test_4_4" 内, 通过以下命令将 origin 指向远程储存库 (将 `<your远程储存库 address>` 改为复制的地址):
 ```
-git remote add origin <your remote repo address>
+git remote add origin <your远程储存库 address>
 ```
 
-假设 remote repo 的默认分支名为 `main`, 先 pull remote repo 中的内容:
+假设远程储存库 的默认分支名为 `main`, 先 pull远程储存库 中的内容:
 ```
 git pull origin main
 ```
 
-将 local repo 的分支切换到 `main` :
+将本地储存库的分支切换到 `main` :
 ```
 git checkout main
 ```
@@ -364,17 +410,17 @@ git checkout main
 git branch --set-upstream-to=origin/main main
 ```
 
-### 4.5. Push Modifications to Remote Repository
+### 4.5. Push改动to远程储存库sitory
 
-请先参考 [4.3. Clone GitHub Repository to Local - SSH](https://github.com/1051727403/SHU-CS-Source-Share/wiki/How-to-Use-Git#43-clone-github-repository-to-local---ssh) clone 一个 remote repo 到本地,  
-或者参考 [4.4. Link Your Local Git Repository to Remote GitHub Repository](https://github.com/1051727403/SHU-CS-Source-Share/wiki/How-to-Use-Git#44-link-your-local-git-repository-to-remote-github-repository) 建立一个 local Git repo 和 remote repo 的连接.
+请先参考 [4.3. Clone GitHub Repository to Local - SSH](https://github.com/1051727403/SHU-CS-Source-Share/wiki/How-to-Use-Git#43-clone-github-repository-to-local---ssh) clone 一个远程储存库 到本地,  
+或者参考 [4.4. Link Your Local Git Repository to Remote GitHub Repository](https://github.com/1051727403/SHU-CS-Source-Share/wiki/How-to-Use-Git#44-link-your-local-git-repository-to-remote-github-repository) 建立一个本地 Git 储存库和远程储存库 的连接.
 
-总之你应该有一个 workspace + local Git repo, 同时 local Git repo 连接到了 remote GitHub repo 的结构.
+总之你应该有一个工作区 + local Git repo, 同时本地 Git 储存库连接到了 remote GitHub repo 的结构.
 
-请先在 workspace 创建一个 "SHU.txt" 文件, 然后将终端路径切换到 workspace 内.
+请先在工作区 创建一个 "SHU.txt" 文件, 然后将终端路径切换到工作区 内.
 
-在 [3.2. Commit Your Modifications to Local Repository](https://github.com/1051727403/SHU-CS-Source-Share/wiki/How-to-Use-Git#32-commit-your-modifications-to-local-git-repository-to-be-a-version) 中, 我们已经讲述了如何将本地的 modifications **commit** 至 local Git repo.  
-请参考该节内容, 将 "我创建了 SHUSHU.txt" 这个 modification **commit** 到 local Git repo 中.
+在 [3.2. Commit Your改动to Local Repository](https://github.com/1051727403/SHU-CS-Source-Share/wiki/How-to-Use-Git#32-commit-your-改动-to-local-git-repository-to-be-a-version) 中, 我们已经讲述了如何将本地的改动**commit** 至 local Git repo.  
+请参考该节内容, 将 "我创建了 SHUSHU.txt" 这个 modification **commit** 到本地 Git 储存库中.
 
 如果你成功了, 当再次输入 `git status` 时, 应该会出现类似下面的提示:
 
@@ -392,20 +438,20 @@ git push origin <branch name>
 刷新 GitHub 上的 Repo 页面, 能够发现 "SHUSHU.txt" 已经被同步至 (remote) GitHub repo.
 
 
-### 4.6. Pull Modifications to Local Repository
+### 4.6. Pull改动to Local Repository
 
-当本地工作区 (local repo) 的项目版本落后于 Remote Repo (或者说 Remote Repo 中有新更新),  
-就需要将 Remote Repo 中的 modifications **pull** 至 local.
+当本地工作区 (local repo) 的项目版本落后于远程储存库 (或者说远程储存库 中有新更新),  
+就需要将远程储存库 中的改动**pull** 至 local.
 
 具体来说, 打开终端, 切换路径到工作区内;
 
-你需要确保自己的 workspace 有 workspace + Git repo, 同时 Git repo 连接到了 GitHub repo 的结构;  
-你可以通过参考 [4.3. Clone GitHub Repository to Local - SSH](https://github.com/1051727403/SHU-CS-Source-Share/wiki/How-to-Use-Git#43-clone-github-repository-to-local---ssh) clone 一个 remote repo 到本地, 或者参考 [4.4. Link Your Local Git Repository to Remote GitHub Repository](https://github.com/1051727403/SHU-CS-Source-Share/wiki/How-to-Use-Git#44-link-your-local-git-repository-to-remote-github-repository)来完成这个结构.
+你需要确保自己的工作区 有工作区 + Git repo, 同时 Git repo 连接到了 GitHub repo 的结构;  
+你可以通过参考 [4.3. Clone GitHub Repository to Local - SSH](https://github.com/1051727403/SHU-CS-Source-Share/wiki/How-to-Use-Git#43-clone-github-repository-to-local---ssh) clone 一个远程储存库 到本地, 或者参考 [4.4. Link Your Local Git Repository to Remote GitHub Repository](https://github.com/1051727403/SHU-CS-Source-Share/wiki/How-to-Use-Git#44-link-your-local-git-repository-to-remote-github-repository)来完成这个结构.
 
 然后输入命令:
 ```
 git pull
 ```
-即可将 GitHub repo 中的 modifications **pull** 至 local.
+即可将 GitHub repo 中的改动**pull** 至 local.
 
 ### 4.7. Adding Sub-Modules
