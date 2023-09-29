@@ -147,7 +147,7 @@ Host github.com
 ```
 
 ## 3. 本地 Git 储存库
-### 3.1. 在工作区内创建 Git 储存库
+### 3.1. 在工作区内创建本地 Git 储存库
 
 你可以为任意一个工作区创建一个本地 Git 储存库, 进而进行版本控制.
 
@@ -229,12 +229,26 @@ Figure 4. commit 第二个版本
 之后的开发过程中如果出现问题, 可以进行**版本回退**, 这里不多赘述.
 
 
-## 4. Remote GitHub Repository
-### 4.1. Create a Remote GitHub Repository
+## 4. 远程 (GitHub) 储存库
+### 4.1. 创建一个远程 GitHub 储存库
 
-请在 GitHub 上创建一个**属于你的** GitHub Repo, 该 Repo 是一个 Remote GitHub Repo.  
+<p align="center">
+<img src=imgs/007.png width=100%><br>
+Figure 5. 如何创建一个远程 GitHub 储存库
+</p>
 
-- **注意**: GitHub 上创建的 repo 默认分支名为 `main` (而非 `master`). 这是为了回应 Black Lives Matter 运动.
+1. 输入 GitHub 的网址进入首页并登录.
+2. 点击左侧的 `New` 按钮创建一个新储存库.
+3. 给储存库取个名字.
+4. 写一个对于当前储存库的简短介绍.
+5. 选择是否公开储存库, 如果不公开, 除了你以外别人都无法看到你的储存库.
+6. 选择是否添加一个 README 文件, 相当于对自己储存库的详细介绍文件. README 文件会展示在储存库的首页.
+7. 选择是否添加 .gitignore 文件; 目的是强制地不跟踪项目中的某些文件; 这个有机会细说吧.
+8. 选择一个 licence, 也就是告诉别人可以怎么使用你的代码: 能不能进行商业行为, 能不能直接复制你的代码不注明你是作者之类的.
+9. GitHub 上目前把默认分支名从 master 改成 main 了, 这是为了回应 Black Lives Matter 运动; 由于本文不会详细谈关于分支的内容, 这个设置的影响不是特别大, 可以直接忽略.
+10. 上面 9 步设置完后, 点右下角 `Create repository`, 你就能成功创建一个远程 GitHub 储存库, 并且跳到储存库的首页了 :) .
+
+- **注意**: GitHub 上创建的 repo 默认分支名为 `main` (而非 `master`).
 
 ### 4.2. (Deprecated) Clone GitHub Repository to Local - HTTPS
 
