@@ -144,7 +144,7 @@ Fig.4 中, 我们 commit 了工作区中所有的更改,
 之后的开发过程中如果出现问题, 可以进行**版本回退**, 这里不多赘述.
 
 
-## 4. 远程 GitHub 储存库
+## 4. 远程储存库
 
 在 [3. 本地 Git 储存库](https://github.com/1051727403/SHU-CS-Source-Share/wiki/How-to-Use-Git-&-GitHub#3-%E6%9C%AC%E5%9C%B0-git-%E5%82%A8%E5%AD%98%E5%BA%93) 中, 我们已经学习了如何在本地进行项目的版本管理.
 
@@ -200,9 +200,6 @@ ssh-keygen -t ed25519 -C "<comments>" -f ~/.ssh/<keyname>
 - `-t ed25519` 表示使用 ed25519 算法; 如果使用 rsa 算法, 建议输入 `-t rsa -b 4096`, 即生成 4096 bits 的密钥
 - `-C "<comments>"` 是对该密钥的说明, 引号内的 `<comments>` 可以替换成任何文字;
 - `-f ~/.ssh/<keyname>` 指出了密钥的生成路径以及密钥的文件名 (可以按需更改), 文件名可以依据自己的需求更改, 生成的密钥可在 "~/.ssh" 路径下找到
-
-
-
 
 **Step 2**
 
@@ -313,7 +310,7 @@ Clone 完成后, "\~/projects" 内将出现一个新的文件夹,
 并且本地 Git 储存库还连接到了一个远程 GitHub 储存库.
 
 ### 4.4. 将本地项目直接连接至远程储存库
-在 [4.3. Clone 远程储存库至本地](https://github.com/1051727403/SHU-CS-Source-Share/wiki/How-to-Use-Git-&-GitHub#43-clone-%E8%BF%9C%E7%A8%8B%E5%82%A8%E5%AD%98%E5%BA%93%E8%87%B3%E6%9C%AC%E5%9C%B0) 中, 我们 clone 下来了一个新储存库, 然后直接在里面写代码.
+在 [4.3. Clone 远程储存库至本地](https://github.com/1051727403/SHU-CS-Source-Share/wiki/How-to-Use-Git-&-GitHub#43-clone-%E8%BF%9C%E7%A8%8B%E5%82%A8%E5%AD%98%E5%BA%93%E8%87%B3%E6%9C%AC%E5%9C%B0) 中, 我们 clone 下来了一个新创建的远程储存库, 然后直接在里面写代码.
 
 然而很多时候是我们先创建了一个工程,  
 写了一些代码,  
