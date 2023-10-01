@@ -312,46 +312,47 @@ Clone 完成后, "\~/projects" 内将出现一个新的文件夹,
 因此**该文件夹已经包含了一个本地 Git 储存库** (无需再使用 `git init` 命令创建一个本地 Git 储存库),  
 并且本地 Git 储存库还连接到了一个远程 GitHub 储存库.
 
-### 4.4. 将本地 Git 储存库链接至远程储存库
+### 4.4. 将本地项目直接连接至远程储存库
+在 [4.3. Clone 远程储存库至本地](https://github.com/1051727403/SHU-CS-Source-Share/wiki/How-to-Use-Git-&-GitHub#43-clone-%E8%BF%9C%E7%A8%8B%E5%82%A8%E5%AD%98%E5%BA%93%E8%87%B3%E6%9C%AC%E5%9C%B0) 中, 我们 clone 下来了一个新储存库, 然后直接在里面写代码.
 
-有时候我们希望把工作区中已有的项目链接到一个新的远程储存库 中,  
-推荐的做法是参考 [4.3. Clone GitHub Repository to Local - SSH](https://github.com/1051727403/SHU-CS-Source-Share/wiki/How-to-Use-Git#43-clone-github-repository-to-local---ssh) clone 一个空 repo 下来,  
-接着把工作区 中的所有东西复制到 clone 下来的 repo 中,  
-参考 [3.2. Commit Your改动to Local Git Repository (to Be a Version)](https://github.com/1051727403/SHU-CS-Source-Share/wiki/How-to-Use-Git#32-commit-your-改动-to-local-git-repository-to-be-a-version) commit 你的 改动,  
-最后参考 [4.5. Push改动to远程储存库sitory](https://github.com/1051727403/SHU-CS-Source-Share/wiki/How-to-Use-Git#45-push-改动-to-remote-repository) 将本地 Git 储存库中记录的改动同步到远程储存库.
+然而很多时候是我们先创建了一个工程,  
+写了一些代码,  
+然后希望把已经写好的代码直接连接到一个新的远程储存库中.
 
-但是如果你的工作区 中通过 [3.1. Initialize Local Git Repository](https://github.com/1051727403/SHU-CS-Source-Share/wiki/How-to-Use-Git#31-initialize-local-git-repository) 已经建立了一个 local Git repo,  
-还有一种做法可以直接将这个本地 Git 储存库链接到 remote Github repo;  
-本节将探讨这个问题.
+> 比如我用 Visual Studio 2022 创建了一个 C++ 项目叫 HelloWorld, 
+> 那么我一定会在本地已经有一个叫 "HelloWorld" 的文件夹.
+> 这个时候我希望在 GitHub 上创建一个远程储存库也叫 "HelloWorld", 然后直接将本地的 "HelloWorld" 项目链接过去.
 
-在 GitHub 上创建一个个人的空 repo 取名为 "remote_test_4_4",  
-在本地创建一个空文件夹 "local_test_4_4" 作为项目文件夹.
+为了直接将本地项目直接连接至远程储存库, 请参考前文, 先完成以下四步:
 
-参考 [3.1. Initialize Local Git Repository](https://github.com/1051727403/SHU-CS-Source-Share/wiki/How-to-Use-Git#31-initialize-local-git-repository) 将 "local_test_4_4" 初始化为一个 local Git repo.  
+1. 创建一个远程 GitHub 储存库 (参考 [4.1. 创建一个远程 GitHub 储存库](https://github.com/1051727403/SHU-CS-Source-Share/wiki/How-to-Use-Git-&-GitHub#41-%E5%88%9B%E5%BB%BA%E4%B8%80%E4%B8%AA%E8%BF%9C%E7%A8%8B-github-%E5%82%A8%E5%AD%98%E5%BA%93) ).
+2. 在本地**已经包含项目文件的工作区**内创建一个本地 Git 储存库 (在工作区路径下使用 `git init` 命令) (参考 [3.1. 在工作区内创建本地 Git 储存库](https://github.com/1051727403/SHU-CS-Source-Share/wiki/How-to-Use-Git-&-GitHub#31-%E5%9C%A8%E5%B7%A5%E4%BD%9C%E5%8C%BA%E5%86%85%E5%88%9B%E5%BB%BA%E6%9C%AC%E5%9C%B0-git-%E5%82%A8%E5%AD%98%E5%BA%93) ).
+3. 将工作区内的所有文件 commit 至本地 Git 储存库, 成为一个版本 (参考 [3.2. 将改动 commit 至本地 Git 储存库](https://github.com/1051727403/SHU-CS-Source-Share/wiki/How-to-Use-Git-&-GitHub#32-%E5%B0%86%E6%94%B9%E5%8A%A8-commit-%E8%87%B3%E6%9C%AC%E5%9C%B0-git-%E5%82%A8%E5%AD%98%E5%BA%93) ).
+3. 生成一对可用的 ssh 密钥和公钥 (如果已经有密钥, 可以跳过) (参考 [4.2. 生成 SSH 密钥 & 公钥](https://github.com/1051727403/SHU-CS-Source-Share/wiki/How-to-Use-Git-&-GitHub#42-%E7%94%9F%E6%88%90-ssh-%E5%AF%86%E9%92%A5--%E5%85%AC%E9%92%A5) ).
+4. 复制远程 GitHub 储存库的 ssh 地址 (参考 [4.3. Clone 远程储存库至本地](https://github.com/1051727403/SHU-CS-Source-Share/wiki/How-to-Use-Git-&-GitHub#43-clone-%E8%BF%9C%E7%A8%8B%E5%82%A8%E5%AD%98%E5%BA%93%E8%87%B3%E6%9C%AC%E5%9C%B0) 中的 Fig.7).
 
-在 "local_test_4_4" 中创建一个文件, 参考 [3.2. Commit Your改动to Local Git Repository (to Be a Version)](https://github.com/1051727403/SHU-CS-Source-Share/wiki/How-to-Use-Git#32-commit-your-改动-to-local-git-repository-to-be-a-version) commit 该 modification 到 local Git repo.
-
-复制你刚刚创建的 GitHub repo 的 ssh 地址.
-
-将终端路径切换到 "local_test_4_4" 内, 通过以下命令将 origin 指向远程储存库 (将 `<your远程储存库 address>` 改为复制的地址):
+接着打开终端, 将终端路径切换到本地的工作区内,  
+通过以下命令使本地 Git 储存库指向远程储存库 (将 `<sshAddress>` 改为复制的地址):
 ```
-git remote add origin <your远程储存库 address>
+git remote add origin <sshAddress>
 ```
 
-假设远程储存库 的默认分支名为 `main`, 先 pull远程储存库 中的内容:
+假设远程储存库的默认分支名为 `main`,  
+先 pull 远程储存库中的内容:
 ```
 git pull origin main
 ```
 
-将本地储存库的分支切换到 `main` :
+然后将本地 Git 储存库的当前分支切换到 `main` :
 ```
 git checkout main
 ```
 
-将 local 的 main 分支与 remote 的 main 分支连接:
+将本地的 main 分支与远程的 main 分支连接:
 ```
 git branch --set-upstream-to=origin/main main
 ```
+Over.
 
 ### 4.5. Push
 
@@ -405,7 +406,7 @@ SSH 链接储存库在直连情况下成功率还是挺高的, 因此设置代�
 
 &#x2757;**注意: 阅读本节需要你有一定的代理相关知识, 具体来说你至少需要知道自己的代理的 IP 地址 (IP Address) 和端口 (Port) 是什么**.
 
-请先根据 [4.2. 生成 SSH 密钥 & 公钥](), 完成一下几件事: 
+请先根据 [4.2. 生成 SSH 密钥 & 公钥](), 完成以下几件事: 
 1. 生成一对能连接至 GitHub 账户的 ssh 密钥 & 公钥
 2. 在 "\~/.ssh" 路径下已经创建 "config" 文件
 3. 在 "config" 中写了一些指令去配置生成的 ssh 密钥
@@ -416,7 +417,7 @@ SSH 链接储存库在直连情况下成功率还是挺高的, 因此设置代�
 Host github.com
   Hostname github.com
   User git
-  ProxyCommand connect -S <IP>:<PORT> %h %p   # Add here to set ssh proxy
+  ProxyCommand connect -S <IP>:<PORT> %h %p   # Add the command here to set ssh proxy
   PreferredAuthentications publickey
   IdentityFile ~/.ssh/<KeyName>
 ```
