@@ -73,13 +73,13 @@ Figure 1. git init 做了什么
 </p>
 
 在 Fig.1 中, 由于我们刚刚创建了一个 Git 储存库, 但还没告诉储存库: "**你应该去跟踪工作区里的 main.cpp 的改动.**"  
-因此 Git 储存库会告诉你: "**我没有跟踪 (Untrack) 你的工作区里叫 'main.cpp 的文件.**"
+因此 Git 储存库会告诉你: "**我没有跟踪 (Untrack) 你的工作区里叫 'main.cpp' 的文件.**"
 
 ### 3.2. 将改动 commit 至本地 Git 储存库
 
 先创建一个空文件夹作为工作区;  
 在文件夹中添加一个文件 (比如 "main.cpp");
-根据 [3.1. 在工作区内创建本地 Git 储存库](), 为工作区初始化一个本地 Git 储存库.
+根据 [3.1. 在工作区内创建本地 Git 储存库](https://github.com/1051727403/SHU-CS-Source-Share/wiki/How-to-Use-Git-&-GitHub#31-%E5%9C%A8%E5%B7%A5%E4%BD%9C%E5%8C%BA%E5%86%85%E5%88%9B%E5%BB%BA%E6%9C%AC%E5%9C%B0-git-%E5%82%A8%E5%AD%98%E5%BA%93), 为工作区初始化一个本地 Git 储存库.
 
 当工作区内的某些文件出现改动, 在终端输入以下命令可以查看详细信息:
 
@@ -145,6 +145,15 @@ Fig.4 中, 我们 commit 了工作区中所有的更改,
 
 
 ## 4. 远程 GitHub 储存库
+
+在 [3. 本地 Git 储存库](https://github.com/1051727403/SHU-CS-Source-Share/wiki/How-to-Use-Git-&-GitHub#3-%E6%9C%AC%E5%9C%B0-git-%E5%82%A8%E5%AD%98%E5%BA%93) 中, 我们已经学习了如何在本地进行项目的版本管理.
+
+但是很多时候, 我们需要在不同的电脑上部署自己的项目 (多人协同开发).
+
+因此会出现 "将本地 Git 储存库同步到一个远程储存库 (例如 GitHub)" 的想法.
+
+本节我们就说说怎么使用远程 GitHub 储存库.
+
 ### 4.1. 创建一个远程 GitHub 储存库
 
 <p align="center">
@@ -257,11 +266,13 @@ ssh -T git@github.com
 
 ### 4.3. Clone 远程储存库至本地
 
-参考 [4.1. 创建一个远程 GitHub 储存库]() 先创建一个远程储存库, 储存库中应该包含两个文件: README 和 LICENSE.
+请参考 [4.1. 创建一个远程 GitHub 储存库]() 先创建一个远程储存库, 储存库中应该包含两个文件: README 和 LICENSE.
 
 我们假设创建的远程储存库的名字为 Test.
 
-参考 Fig.7 复制远程储存库地址: 
+接着请参考 [4.2. 生成 SSH 密钥 & 公钥](https://github.com/1051727403/SHU-CS-Source-Share/wiki/How-to-Use-Git-&-GitHub#42-%E7%94%9F%E6%88%90-ssh-%E5%AF%86%E9%92%A5--%E5%85%AC%E9%92%A5) 生成一对能连接到 GitHub 的密钥.
+
+上述步骤做完后, 请参考 Fig.7 复制远程储存库地址: 
 
 <p align="center">
 <img src=imgs/009.png width=100%><br>
@@ -276,7 +287,7 @@ Figure 7. 复制 GitHub 储存库的步骤.
 6. 在弹出窗口点击 `SSH`
 7. 点击小方块复制储存库地址
 
-回到你的电脑, 我们假设你在 "\~" 下 创建了一个文件夹叫 "projects".
+回到你的电脑, 我们假设在 "\~" 下 创建了一个文件夹叫 "projects".
 
 &#x2757;**注意**: 在 Linux 下, 如果你的用户名是 "james", 那么在终端输入路径时, 开头的 "\~" 会被系统自动替换为 "/home/james"; 而如果是 Windows, "\~" 会被自动替换为 "C:/Users/james".
 
@@ -303,7 +314,7 @@ Clone 完成后, "\~/projects" 内将出现一个新的文件夹,
 
 ### 4.4. 将本地 Git 储存库链接至远程储存库
 
-有时候我们希望把工作区 中已有的项目链接到一个新的远程储存库 中,  
+有时候我们希望把工作区中已有的项目链接到一个新的远程储存库 中,  
 推荐的做法是参考 [4.3. Clone GitHub Repository to Local - SSH](https://github.com/1051727403/SHU-CS-Source-Share/wiki/How-to-Use-Git#43-clone-github-repository-to-local---ssh) clone 一个空 repo 下来,  
 接着把工作区 中的所有东西复制到 clone 下来的 repo 中,  
 参考 [3.2. Commit Your改动to Local Git Repository (to Be a Version)](https://github.com/1051727403/SHU-CS-Source-Share/wiki/How-to-Use-Git#32-commit-your-改动-to-local-git-repository-to-be-a-version) commit 你的 改动,  
