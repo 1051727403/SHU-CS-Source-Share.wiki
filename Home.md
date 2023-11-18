@@ -1,6 +1,5 @@
 # SHU-CS-Source-Share Wiki
-## General Resources
-# 🔥资料地址汇总(不包括电子书)
+
 
 ## 🔥如何分享提交资料？
 如果你希望贡献此仓库, 请先确保自己下载了 git, 并且能够成功 clone GitHub 中的远程仓库.  
