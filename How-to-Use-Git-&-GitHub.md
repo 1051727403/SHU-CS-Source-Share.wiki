@@ -258,12 +258,11 @@ ssh -T git@github.com
 接着会有类似于: `Hi jamesnulliu! You've successfully authenticated, but GitHub does not provide shell access.` 的提示.
 
 如果提示: `git@github.com: Permission denied (publickey)`,  
-可能是网络连接失败, 可以再试几次,  
-或者参考 [4.8. 设置 SSH 代理]() 设置代理.
+可能是网络连接失败, 可以再试几次.
 
 ### 4.3. Clone 远程储存库至本地
 
-请参考 [4.1. 创建一个远程 GitHub 储存库]() 先创建一个远程储存库, 储存库中应该包含两个文件: README 和 LICENSE.
+请参考 [4.1. 创建一个远程 GitHub 储存库](https://github.com/1051727403/SHU-CS-Source-Share/wiki/How-to-Use-Git-&-GitHub#41-%E5%88%9B%E5%BB%BA%E4%B8%80%E4%B8%AA%E8%BF%9C%E7%A8%8B-github-%E5%82%A8%E5%AD%98%E5%BA%93) 先创建一个远程储存库, 储存库中应该包含两个文件: README 和 LICENSE.
 
 我们假设创建的远程储存库的名字为 Test.
 
@@ -299,8 +298,6 @@ cd ~/projects
 ```
 git clone <RepoAddress>
 ```
-
-> 如果出现网络连接或者端口错误, 可以参考 [4.8. 设置 SSH 代理]() 设置代理.
 
 Clone 完成后, "\~/projects" 内将出现一个新的文件夹,  
 该文件夹的名字与 GitHub 上你创建的远程 GitHub 储存库的名称相同 (对于 Fig.7, 我 clone 下来的文件夹应该叫 "Test");   
@@ -353,14 +350,14 @@ Over.
 
 ### 4.5. Push
 
-请先参考 [4.3. Clone GitHub Repository to Local - SSH](https://github.com/1051727403/SHU-CS-Source-Share/wiki/How-to-Use-Git#43-clone-github-repository-to-local---ssh) clone 一个远程储存库 到本地,  
-或者参考 [4.4. Link Your Local Git Repository to Remote GitHub Repository](https://github.com/1051727403/SHU-CS-Source-Share/wiki/How-to-Use-Git#44-link-your-local-git-repository-to-remote-github-repository) 建立一个本地 Git 储存库和远程储存库 的连接.
+请先参考 [4.3. Clone 远程储存库至本地](https://github.com/1051727403/SHU-CS-Source-Share/wiki/How-to-Use-Git-&-GitHub#43-clone-%E8%BF%9C%E7%A8%8B%E5%82%A8%E5%AD%98%E5%BA%93%E8%87%B3%E6%9C%AC%E5%9C%B0) clone 一个远程储存库到本地,  
+或者参考 [4.4. 将本地项目直接连接至远程储存库](https://github.com/1051727403/SHU-CS-Source-Share/wiki/How-to-Use-Git-&-GitHub#44-%E5%B0%86%E6%9C%AC%E5%9C%B0%E9%A1%B9%E7%9B%AE%E7%9B%B4%E6%8E%A5%E8%BF%9E%E6%8E%A5%E8%87%B3%E8%BF%9C%E7%A8%8B%E5%82%A8%E5%AD%98%E5%BA%93) 建立一个本地 Git 储存库和远程储存库 的连接.
 
 总之你应该有一个工作区 + local Git repo, 同时本地 Git 储存库连接到了 remote GitHub repo 的结构.
 
 请先在工作区 创建一个 "SHU.txt" 文件, 然后将终端路径切换到工作区 内.
 
-在 [3.2. Commit Your改动to Local Repository](https://github.com/1051727403/SHU-CS-Source-Share/wiki/How-to-Use-Git#32-commit-your-改动-to-local-git-repository-to-be-a-version) 中, 我们已经讲述了如何将本地的改动**commit** 至 local Git repo.  
+在 [3.2. 将改动 commit 至本地 Git 储存库](https://github.com/1051727403/SHU-CS-Source-Share/wiki/How-to-Use-Git-&-GitHub#32-%E5%B0%86%E6%94%B9%E5%8A%A8-commit-%E8%87%B3%E6%9C%AC%E5%9C%B0-git-%E5%82%A8%E5%AD%98%E5%BA%93) 中, 我们已经讲述了如何将本地的改动**commit** 至 local Git repo.  
 请参考该节内容, 将 "我创建了 SHUSHU.txt" 这个 modification **commit** 到本地 Git 储存库中.
 
 如果你成功了, 当再次输入 `git status` 时, 应该会出现类似下面的提示:
@@ -382,41 +379,32 @@ git push origin <branch name>
 ### 4.6. Pull
 
 当本地工作区 (local repo) 的项目版本落后于远程储存库 (或者说远程储存库 中有新更新),  
-就需要将远程储存库 中的改动**pull** 至 local.
+就需要将远程储存库 中的改动 **pull** 至 local.
 
 具体来说, 打开终端, 切换路径到工作区内;
 
-你需要确保自己的工作区 有工作区 + Git repo, 同时 Git repo 连接到了 GitHub repo 的结构;  
-你可以通过参考 [4.3. Clone GitHub Repository to Local - SSH](https://github.com/1051727403/SHU-CS-Source-Share/wiki/How-to-Use-Git#43-clone-github-repository-to-local---ssh) clone 一个远程储存库 到本地, 或者参考 [4.4. Link Your Local Git Repository to Remote GitHub Repository](https://github.com/1051727403/SHU-CS-Source-Share/wiki/How-to-Use-Git#44-link-your-local-git-repository-to-remote-github-repository)来完成这个结构.
+你需要确保自己的工作区有工作区 + Git repo, 同时 Git repo 连接到了 GitHub repo 的结构;  
+你可以通过参考 [4.3. Clone 远程储存库至本地](https://github.com/1051727403/SHU-CS-Source-Share/wiki/How-to-Use-Git-&-GitHub#43-clone-%E8%BF%9C%E7%A8%8B%E5%82%A8%E5%AD%98%E5%BA%93%E8%87%B3%E6%9C%AC%E5%9C%B0) clone 一个远程储存库 到本地, 或者参考 [4.4. 将本地项目直接连接至远程储存库](https://github.com/1051727403/SHU-CS-Source-Share/wiki/How-to-Use-Git-&-GitHub#44-%E5%B0%86%E6%9C%AC%E5%9C%B0%E9%A1%B9%E7%9B%AE%E7%9B%B4%E6%8E%A5%E8%BF%9E%E6%8E%A5%E8%87%B3%E8%BF%9C%E7%A8%8B%E5%82%A8%E5%AD%98%E5%BA%93) 来完成这个结构.
 
 然后输入命令:
 ```
 git pull
 ```
-即可将 GitHub repo 中的改动**pull** 至 local.
-
-### 4.8. 设置 SSH 代理
-
-SSH 链接储存库在直连情况下成功率还是挺高的, 因此设置代理不是必须的.
-
-然而如果你用 GitLab 作为远程储存库, 或者国内直连实在连不上, 就可能需要设置 SSH 的代理.
-
-&#x2757;**注意: 阅读本节需要你有一定的代理相关知识, 具体来说你至少需要知道自己的代理的 IP 地址 (IP Address) 和端口 (Port) 是什么**.
-
-请先根据 [4.2. 生成 SSH 密钥 & 公钥](), 完成以下几件事: 
-1. 生成一对能连接至 GitHub 账户的 ssh 密钥 & 公钥
-2. 在 "\~/.ssh" 路径下已经创建 "config" 文件
-3. 在 "config" 中写了一些指令去配置生成的 ssh 密钥
-
-打开 "config", 做出如下更改以设置 ssh 代理 (`<IP>` 和 `<PORT>` 和 `<KeyName>` 请替换为对应代理 IP 地址和端口和 ssh 密钥名):
-
-```
-Host github.com
-  Hostname github.com
-  User git
-  ProxyCommand connect -S <IP>:<PORT> %h %p   # Add the command here to set ssh proxy
-  PreferredAuthentications publickey
-  IdentityFile ~/.ssh/<KeyName>
-```
+即可将 GitHub repo 中的改动 **pull** 至 local.
 
 ### 4.7. Adding Sub-Modules
+为什么要添加 Sub-Module? 因为你的当前项目可能用到别人的项目的代码, 如果别人的项目更新了, 通过将别人的项目添加为你的项目的 Sub-Module 的方式, 就能快速同步别人的更新.
+
+假设你已经有了一个项目, 项目有工作区 + Git repo, 同时 Git repo 连接到了 GitHub repo 的结构.
+
+在工作区内打开终端, 输入以下命令可以将他人的 Github 项目添加为当前你的项目的 sub-module:
+
+```bash
+git submodule add <url> <path>
+```
+
+例如你的工作区路径为 "D:/projects/project1/", 他人的 Github 项目链接为 "git@github.com:12345/project2"; 
+
+输入指令 `git submodule add git@github.com:12345/project2 ./p2` 后, 在 "D:/projects/project1/" 路径下会出现一个新文件夹 "p2", 文件夹内就是 project2 的全部内容.
+
+当他人更新了 project2 的代码, 你只需要在 "D:/projects/project1/p2" 路径下打开终端, 输入 `git pull` 即可.
