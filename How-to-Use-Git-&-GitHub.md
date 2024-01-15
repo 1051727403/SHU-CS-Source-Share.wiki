@@ -185,6 +185,10 @@ SSH 是一种网络协议, 用于计算机之间的加密登录;
 
 本文使用 ed25519 算法生成密钥.
 
+**Key Points**
+- 在你的系统下, 你可以生成多对 SSH 密钥, 然后将其中的一对绑定到 GitHub 账号.
+
+
 **Step 1**
 
 &#x2757;**注意: 在 Linux 下, 如果你的用户名是 "james", 那么在终端输入路径时, 开头的 "\~" 会被系统自动替换为 "/home/james"; 而如果是 Windows, "\~" 会被自动替换为 "C:/Users/james"**.
@@ -228,7 +232,7 @@ Host github.com
 接着我们要在自己的 GitHub 账号中添加公钥,  
 目的是给远程储存库加密.
 
-在你的电脑上, 复制 "\~/.ssh" 路径下 `<KeyName>.pub` 文件中的所有内容 (Linux 建议用 xclip 复制) (复制的内容就是公钥).
+在你的电脑上, 复制 "\~/.ssh" 路径下 `<KeyName>.pub` 文件中的所有内容 (复制的内容就是公钥).
 
 <p align="center">
 <img src=imgs/008.png width=100%><br>
@@ -321,7 +325,6 @@ Clone 完成后, "\~/projects" 内将出现一个新的文件夹,
 
 1. 创建一个远程 GitHub 储存库 (参考 [4.1. 创建一个远程 GitHub 储存库](#41-创建一个远程-github-储存库)).
 2. 在本地**已经包含项目文件的工作区**内创建一个本地 Git 储存库 (在工作区路径下使用 `git init` 命令) (参考 [3.1. 在工作区内创建本地 Git 储存库](#31-在工作区内创建本地-git-储存库)).
-3. 将工作区内的所有文件 commit 至本地 Git 储存库, 成为一个版本 (参考 [3.2. 将改动 commit 至本地 Git 储存库](#32-将改动-commit-至本地-git-储存库) ).
 3. 生成一对可用的 ssh 密钥和公钥 (如果已经有密钥, 可以跳过) (参考 [4.2. 生成 SSH 密钥 & 公钥](#42-生成-ssh-密钥--公钥)).
 4. 复制远程 GitHub 储存库的 ssh 地址 (参考 [4.3. Clone 远程储存库至本地](#43-clone-远程储存库至本地) 中的 Fig.7).
 
@@ -346,13 +349,19 @@ git checkout main
 ```
 git branch --set-upstream-to=origin/main main
 ```
+
+提交本地更改至本地 git 储存库:
+```
+git add .
+git commit -m "Initial Update"
+```
 Over.
 
 ### 4.5. Push
 
-请先参考 [4.3. Clone 远程储存库至本地](#43-clone-远程储存库至本地) clone 一个远程储存库到本地, 或者参考 [4.4. 将本地项目直接连接至远程储存库](#44-将本地项目直接连接至远程储存库) 建立一个本地 Git 储存库和远程储存库 的连接.
+请先参考 [4.3. Clone 远程储存库至本地](#43-clone-远程储存库至本地) clone 一个远程储存库到本地, 或者参考 [4.4. 将本地项目直接连接至远程储存库](#44-将本地项目直接连接至远程储存库) 建立一个本地 Git 储存库和远程储存库的连接.
 
-总之你应该有一个工作区 + local Git repo, 同时本地 Git repo 连接到了 remote GitHub repo 的结构.
+总之你应该有一个 **工作区 + local Git repo, 同时本地 Git repo 连接到了 remote GitHub repo** 的结构.
 
 请先在工作区 创建一个 "SHU.txt" 文件, 然后将终端路径切换到工作区内.
 
