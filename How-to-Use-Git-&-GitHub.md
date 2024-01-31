@@ -187,7 +187,9 @@ SSH 是一种网络协议, 用于计算机之间的加密登录;
 
 **Key Points**
 - 在你的系统下, 你可以生成多对 SSH 密钥, 然后将其中的一对绑定到 GitHub 账号.
-
+- 你可以把其他的密钥绑定到其他地方, 比如 Gitee.
+- ssh 一般来说直连就能 clone Github 上的储存库, 不需要走代理; 因此对有些场景比较友好.
+- ssh 比 http 更安全.
 
 **Step 1**
 
@@ -213,7 +215,7 @@ ssh-keygen -t ed25519 -C "<comments>" -f /home/<your_user_name>/.ssh/<key_name>
 - `ssh-keygen` 表示生成 ssh 密钥
 - `-t ed25519` 表示使用 ed25519 算法; 如果使用 rsa 算法, 建议输入 `-t rsa -b 4096`, 即生成 4096 bits 的密钥
 - `-C "<comments>"` 是对该密钥的说明, 引号内的 `<comments>` 可以替换成任何文字;
-- `-f xxx/.ssh/<keyname>` 指出了密钥的生成路径以及密钥的文件名 (可以按需更改), 文件名可以依据自己的需求更改, 生成的密钥可在 "xxx/.ssh" 路径下找到
+- `-f xxx/.ssh/<keyname>` 指出了密钥的生成路径以及密钥的文件名 (可以按需更改), 文件名可以依据自己的需求更改, 生成的密钥可在 "xxx/.ssh" 路径下找到;
 
 **Step 2**
 
@@ -259,11 +261,22 @@ Figure 6. 如何给 GitHub 添加 SSH 公钥
 6. 在 Key 窗口粘贴前面复制的 `<KeyName>.pub` 中的所有内容
 7. 点击按钮 `Add SSH key`
 
-回到电脑, 任意位置打开终端, 输入以下命令:
+**Step 5**
+
+回到电脑, 任意位置打开终端, 
+
+&#x2757;**在 linux, 我们需要额外设置密钥的权限为仅有你可读, 因此需要补一条指令 (将其中的 `<your_user_name>` 和 `<key_name>` 替换为相应内容):**
+``` bash
+# Linux only:
+chmod -R 600 /home/<your_user_name>/.ssh/<key_name>
+```
+
+输入以下命令测试和 github 的 ssh 连接:
 
 ```
 ssh -T git@github.com
 ```
+
 
 终端提示输入密码, 输入刚才设置的密码.
   
@@ -298,7 +311,7 @@ Figure 7. 复制 GitHub 储存库的步骤.
 6. 在弹出窗口点击 `SSH`
 7. 点击小方块复制储存库地址
 
-回到你的电脑, 我们假设在 "\~" 下 创建了一个文件夹叫 "projects".
+回到你的电脑, 我们假设在 "\~" 下 创建一个文件夹叫 "projects".
 
 &#x2757;**注意**: 在 Linux 下, 如果你的用户名是 "james", 那么在终端输入路径时, 开头的 "\~" 会被系统自动替换为 "/home/james"; 而如果是 Windows, "\~" 会被自动替换为 "C:/Users/james".
 
@@ -366,7 +379,6 @@ git branch --set-upstream-to=origin/main main
 git add .
 git commit -m "Initial Update"
 ```
-Over.
 
 ### 4.5. Push
 
