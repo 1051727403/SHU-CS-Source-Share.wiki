@@ -193,17 +193,27 @@ SSH 是一种网络协议, 用于计算机之间的加密登录;
 
 &#x2757;**注意: 在 Linux 下, 如果你的用户名是 "james", 那么在终端输入路径时, 开头的 "\~" 会被系统自动替换为 "/home/james"; 而如果是 Windows, "\~" 会被自动替换为 "C:/Users/james"**.
 
-在任意位置右键打开终端, 输入以下命令 (请把 `<comments>` 和 `<keyname>` 替换为你希望的内容):
+在你的个人文件夹下创建一个叫 ".ssh" 的文件夹. 可以通过在终端中输入以下命令创建文件夹 (如果已经创建, 会报错文件夹已存在; 忽视即可):
 
+```bash
+mkdir ~/.ssh
 ```
-ssh-keygen -t ed25519 -C "<comments>" -f ~/.ssh/<keyname>
+
+根据不同的平台, 在终端输入以下两个命令之一, 进而创建 SSH Keys (请把 `<comments>`, `<key_name>`, `<your_user_name>` 替换为合理的内容):
+
+```bash
+# Windows:
+ssh-keygen -t ed25519 -C "<comments>" -f C:/Users/<your_user_name>/.ssh/<key_name>
+
+# Linux:
+ssh-keygen -t ed25519 -C "<comments>" -f /home/<your_user_name>/.ssh/<key_name>
 ```
 
 命令解释:
 - `ssh-keygen` 表示生成 ssh 密钥
 - `-t ed25519` 表示使用 ed25519 算法; 如果使用 rsa 算法, 建议输入 `-t rsa -b 4096`, 即生成 4096 bits 的密钥
 - `-C "<comments>"` 是对该密钥的说明, 引号内的 `<comments>` 可以替换成任何文字;
-- `-f ~/.ssh/<keyname>` 指出了密钥的生成路径以及密钥的文件名 (可以按需更改), 文件名可以依据自己的需求更改, 生成的密钥可在 "~/.ssh" 路径下找到
+- `-f xxx/.ssh/<keyname>` 指出了密钥的生成路径以及密钥的文件名 (可以按需更改), 文件名可以依据自己的需求更改, 生成的密钥可在 "xxx/.ssh" 路径下找到
 
 **Step 2**
 
@@ -217,11 +227,12 @@ ssh-keygen -t ed25519 -C "<comments>" -f ~/.ssh/<keyname>
 
 进入 "\~/.ssh" (里面应该有你之前创建的密钥文件),  
 新建一个文件, 取名为 `config` (**不要保留任何后缀名**),  
-在文件内输入以下内容 (根据之前的命令修改 `<keyname>`) 以设置你的 ssh 密钥:
+在文件内输入以下内容 (根据之前的命令修改 Identity File 的路径, 也就是你的密钥路径) 以设置你的 ssh 密钥:
 
 ```
 Host github.com
-  Hostname github.com
+  Hostname ssh.github.com
+  Port 443
   User git
   PreferredAuthentications publickey
   IdentityFile ~/.ssh/<keyname>
