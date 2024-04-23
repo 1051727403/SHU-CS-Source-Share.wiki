@@ -238,6 +238,8 @@ Host github.com
   User git
   PreferredAuthentications publickey
   IdentityFile ~/.ssh/<keyname>
+  TCPKeepAlive yes
+  IdentitiesOnly yes
 ```
 
 **Step 4**
